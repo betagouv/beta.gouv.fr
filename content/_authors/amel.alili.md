@@ -22,10 +22,10 @@ missions:
     employer: scopyleft
     startups:
       - espace-membre
-  - start: 2026-04-14
-    end: 2026-12-14
+  - start: 2026-05-01
+    end: 2027-03-30
     status: independent
-    employer: scopyleft
+    employer: Cober
 previously:
   - dossierfacile
   - tchap

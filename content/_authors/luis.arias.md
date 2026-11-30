@@ -16,6 +16,12 @@ missions:
     employer: DINUM
     startups:
       - cahiers-citoyens
+  - start: 2026-11-30
+    end: 2027-02-28
+    status: admin
+    employer: DINUM
+    startups:
+      - assistant-rh
 link: https://www.linkedin.com/in/luisarias/
 github: kaaloo
 competences:

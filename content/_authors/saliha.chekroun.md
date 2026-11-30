@@ -11,7 +11,7 @@ missions:
     startups:
       - le-taxi
   - start: 2026-06-25
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Docapost
     startups:
