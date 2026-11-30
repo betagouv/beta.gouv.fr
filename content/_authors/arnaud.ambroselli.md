@@ -24,7 +24,7 @@ missions:
     startups:
       - recosante
   - start: 2024-08-01
-    end: 2026-11-30
+    end: 2027-05-28
     status: independent
     employer: La Manufacture
     startups:

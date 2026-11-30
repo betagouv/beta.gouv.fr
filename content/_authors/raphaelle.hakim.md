@@ -4,9 +4,9 @@ fullname: Raphaëlle Hakim
 role: Déploiement
 missions:
   - start: 2024-03-25
-    end: 2026-11-30
+    end: 2027-04-30
     status: independent
-    employer: LBC
+    employer: Malt
     startups:
       - recommandations-collaboratives
       - urbanvitaliz

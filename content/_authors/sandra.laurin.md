@@ -7,7 +7,7 @@ competences:
   - Product design
 missions:
   - start: 2025-07-30
-    end: 2026-12-30
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

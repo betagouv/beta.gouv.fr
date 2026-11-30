@@ -11,7 +11,7 @@ missions:
     startups:
       - preuve-de-covoiturage
   - start: 2024-02-05
-    end: 2026-11-30
+    end: 2027-03-31
     status: independent
     employer: Pathtech
     startups:
@@ -22,5 +22,9 @@ competences:
   - Développement
   - Développement Full-stack
   - DevOps
+  - Docker
+  - PostgreSQL
+  - Sécurité informatique
+  - JavaScript/TypeScript
 ---
 Développeur et mordu de surf !

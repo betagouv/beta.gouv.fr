@@ -6,12 +6,15 @@ link: https://tmzn.me
 github: ThibaudMZN
 missions:
   - start: 2023-02-17
-    end: 2026-12-30
+    end: 2027-02-28
     status: independent
-    employer: Omnicité La Zone
+    employer: Crème de la crème
     startups:
       - demain-specialiste-cyber
       - homologation
+      - mes-services-cyber
+      - mon-aide-cyber
+      - recocyber
 memberType: beta
 competences:
   - Développement Backend

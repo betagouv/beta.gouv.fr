@@ -8,4 +8,7 @@ missions:
     end: 2026-12-31
     status: admin
     employer: DIRMMEMN
+    startups:
+      - monitor-fil-cril
+github: Erlie14
 ---

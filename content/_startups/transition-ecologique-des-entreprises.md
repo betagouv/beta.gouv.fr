@@ -18,6 +18,8 @@ phases:
     start: 2023-03-30
   - name: acceleration
     start: 2025-03-01
+  - name: consolidation
+    start: 2026-05-07
 techno:
   - Vue.js
   - TypeScript
@@ -46,6 +48,9 @@ events:
     comment: Comité d'investissement
   - name: committee
     date: 2025-10-02
+    comment: Comité d'investissement
+  - name: committee
+    date: 2026-05-07
     comment: Comité d'investissement
 mon_service_securise: true
 impact_url: https://mission-transition-ecologique.beta.gouv.fr/stats

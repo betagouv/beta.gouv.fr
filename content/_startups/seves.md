@@ -18,7 +18,7 @@ usertypes:
 techno:
   - django
   - python
-link: https://seves.beta.gouv.fr
+link: https://seves.beta.gouv.fr/core/accueil/
 mon_service_securise: true
 repository: https://github.com/betagouv/seves
 events:
