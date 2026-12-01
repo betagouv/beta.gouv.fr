@@ -25,7 +25,7 @@ missions:
     startups:
       - france-numerique-ensemble
   - start: 2026-03-02
-    end: 2026-12-31
+    end: 2027-01-31
     status: independent
     employer: Malt
 badges:

@@ -18,13 +18,13 @@ competences:
   - UI
 missions:
   - start: 2024-09-17
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Mtes
     startups:
       - otelo
   - start: 2024-11-25
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Malt
     startups:
@@ -37,7 +37,7 @@ missions:
       - les.bases
       - suite.d.outils.des.mediateurs.numeriques
   - start: 2026-05-11
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Docaposte
     startups:

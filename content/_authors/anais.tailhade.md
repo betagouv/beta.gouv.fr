@@ -5,7 +5,7 @@ domaine: Support
 github: Anais-Tailhade
 missions:
   - start: 2021-11-18
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

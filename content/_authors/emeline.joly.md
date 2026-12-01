@@ -5,8 +5,9 @@ domaine: Produit
 github: emelinejy
 missions:
   - start: 2021-10-12
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
+    employer: MALT
     startups:
       - territoires-en-transitions
 link: https://www.linkedin.com/in/emeline-joly-162453170/

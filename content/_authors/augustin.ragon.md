@@ -11,9 +11,9 @@ missions:
     startups:
       - carnet.de.bord
   - start: 2022-03-04
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
-    employer: Little Big Connection
+    employer: La Manufacture
     startups:
       - deveco
 competences:

@@ -5,7 +5,7 @@ usertypes:
   - association
   - collectivite-territoriale
   - entreprise
-title: Renforcer l'efficacité des Parcs Naturels Marins
+title: Mon Parc marin
 mission: Améliorer la prise en compte des enjeux de biodiversité dans les aires protégées
 incubator: dinum
 sponsors:
@@ -41,16 +41,11 @@ Aujourd'hui, **67 % des milieux marins** à l'échelle mondiale sont détérior�
 #### Politique publique
 
 
-L’Office français de la biodiversité pilote des chantiers clés pour lutter contre cet effondrement, notamment à travers le projet européen LIFE BIODIV FRANCE qui met en oeuvre la Stratégie nationale biodiversité 2030 :
-
-Réduire les pressions & Mobiliser tous les acteurs via le renforcement de l'efficacité des aires protégées.
+L’Office français de la biodiversité pilote des chantiers clés pour lutter contre cet effondrement, notamment à travers le projet européen LIFE BIODIV FRANCE qui met en oeuvre la Stratégie nationale biodiversité 2030 : Réduire les pressions & Mobiliser tous les acteurs via le renforcement de l'efficacité des aires protégées.
 
 **En effet, dans le milieu marin, les Parcs naturels marins (au nombre de 8 en France) représentent un outil majeur et concret pour atteindre ces ambitions.**
 
-**Situés dans des zones à forts enjeux écologiques et socio-économiques, ils ont pour mission de concilier protection de la biodiversité et activités humaines**
-
-grâce à : 
-
+**Situés dans des zones à forts enjeux écologiques et socio-économiques, ils ont pour mission de concilier protection de la biodiversité et activités humaines** grâce à : 
 * une gouvernance locale et partagée, permettant de mobiliser les acteurs du territoire.
 * une feuille de route ambitieuse : le plan de gestion : un projet de territoire à 15 ans
 
@@ -58,7 +53,7 @@ grâce à :
 #### Problématique
 
 
-MAIS la mise en œuvre de cette mission rencontre des freins... 
+La mise en œuvre de cette mission rencontre des freins... 
 
 Un **manque d’accès fluide aux informations essentielles** : réglementations en vigueur, données sur les habitats sensibles, espèces protégées (contexte, spatialisation et indicateurs) ou actions et recommandations du parc.
 

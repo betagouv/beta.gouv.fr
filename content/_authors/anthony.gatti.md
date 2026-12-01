@@ -28,7 +28,7 @@ missions:
     startups:
       - lucca
   - start: 2026-01-19
-    end: 2026-12-31
+    end: 2027-03-01
     status: independent
     employer: Malt
     startups:

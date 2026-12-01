@@ -29,7 +29,7 @@ missions:
     startups:
       - recosante
   - start: 2023-03-01
-    end: 2026-12-31
+    end: 2027-02-28
     status: independent
     employer: littlebigconnection+cadresenmission
     startups:

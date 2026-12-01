@@ -8,7 +8,7 @@ missions:
     end: 2026-05-15
     status: admin
   - start: 2026-05-04
-    end: 2026-12-31
+    end: 2027-06-30
     status: admin
     startups:
       - ecco

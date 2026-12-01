@@ -15,6 +15,8 @@ sponsors:
 phases:
   - name: investigation
     start: 2024-04-04
+  - name: construction
+    start: 2026-12-01
 events:
   - name: product_launch
     date: 2024-11-29

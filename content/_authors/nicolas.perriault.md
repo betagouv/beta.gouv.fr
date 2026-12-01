@@ -66,6 +66,12 @@ missions:
     employer: Malt
     startups:
       - ecobalyse
+  - start: 2027-01-01
+    end: 2027-03-31
+    status: independent
+    employer: MALT
+    startups:
+      - ecobalyse
 competences:
   - Développement Full-stack
   - Django

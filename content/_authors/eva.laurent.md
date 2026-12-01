@@ -5,7 +5,7 @@ domaine: Déploiement
 github: Evajuliab
 missions:
   - start: 2023-06-21
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Malt
     startups:

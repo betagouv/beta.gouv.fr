@@ -4,11 +4,11 @@ domaine: Autre
 link: https://laboiteaecrire.fr/
 missions:
   - start: 2023-02-14
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: La Startup d'État Engagement Civique
     startups:
-      - api-engagement
+      - plateforme-de-l-engagement
 competences:
   - Communication
 memberType: autre
