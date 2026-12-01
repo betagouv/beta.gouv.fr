@@ -12,13 +12,13 @@ missions:
     startups:
       - trackdechets
   - start: 2026-06-02
-    end: 2027-02-02
+    end: 2027-05-31
     status: independent
     employer: Crème de la crème
     startups:
       - boris
   - start: 2026-09-09
-    end: 2026-12-09
+    end: 2027-05-31
     status: independent
     employer: Crème de la crème
     startups:

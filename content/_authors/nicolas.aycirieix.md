@@ -5,7 +5,7 @@ github: nicoayci
 domaine: Développement
 missions:
   - start: 2023-02-13
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
     employer: MEP
     startups:

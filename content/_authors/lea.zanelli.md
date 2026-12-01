@@ -5,7 +5,7 @@ domaine: Déploiement
 competences: []
 missions:
   - start: 2026-08-06
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

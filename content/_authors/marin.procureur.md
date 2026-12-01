@@ -11,6 +11,12 @@ missions:
     employer: UT7
     startups:
       - pilotagevoiepro
+  - start: 2026-12-01
+    end: 2027-04-01
+    status: independent
+    employer: MALT
+    startups:
+      - dalo-assist-usagers-et-contentieux
 memberType: beta
 competences:
   - Développement Backend

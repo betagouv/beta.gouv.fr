@@ -21,7 +21,7 @@ missions:
   - start: 2025-01-06
     end: 2026-12-31
     status: independent
-    employer: Malt
+    employer: Creme de la Creme
     startups:
       - vues-immersives-libres
   - start: 2025-11-24
@@ -43,7 +43,7 @@ missions:
     startups:
       - viz-eau
   - start: 2026-06-22
-    end: 2026-11-30
+    end: 2027-02-28
     status: independent
     employer: Creme de la Creme
     startups:

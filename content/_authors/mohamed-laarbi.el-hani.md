@@ -11,7 +11,7 @@ competences:
   - PostgreSQL
 missions:
   - start: 2025-11-18
-    end: 2026-12-31
+    end: 2027-02-28
     status: service
     employer: DINUM
     startups:

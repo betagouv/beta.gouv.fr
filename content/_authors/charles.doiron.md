@@ -5,6 +5,12 @@ domaine: Développement
 link: https://www.charlesdoiron.fr
 github: charlesdoiron
 missions:
+  - start: 2023-12-11
+    end: 2024-05-24
+    status: independent
+    employer: fabrique
+    startups:
+      - recosante
   - start: 2023-12-29
     end: 2024-07-30
     status: independent
@@ -15,6 +21,12 @@ missions:
     end: 2026-01-06
     status: independent
     employer: Anct
+    startups:
+      - infrastructures.numeriques
+  - start: 2024-06-03
+    end: 2025-10-01
+    status: independent
+    employer: Malt
     startups:
       - infrastructures.numeriques
   - start: 2025-09-01

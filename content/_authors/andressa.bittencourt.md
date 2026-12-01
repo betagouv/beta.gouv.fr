@@ -4,13 +4,13 @@ fullname: Andressa BITTENCOURT
 role: Consultante en communication
 missions:
   - start: 2024-06-04
-    end: 2026-12-31
+    end: 2027-05-30
     status: independent
     employer: Diair
     startups:
       - refugies.info
   - start: 2025-10-01
-    end: 2026-12-31
+    end: 2027-01-31
     status: independent
     employer: Malt
     startups:

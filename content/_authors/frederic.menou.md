@@ -6,7 +6,7 @@ link: https://frederic.menou.me
 github: ptitfred
 missions:
   - start: 2024-03-18
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Mon Equipe Produit
     startups:

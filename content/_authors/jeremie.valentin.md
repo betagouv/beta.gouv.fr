@@ -7,9 +7,7 @@ competences: []
 missions:
   - start: 2026-11-27
     end: 2027-04-27
-    employer: Montpellier Métropole
     status: admin
-    startups: []
-teams: []
+    employer: Montpellier Métropole
 ---
 Géographe - Open Data

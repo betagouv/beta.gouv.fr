@@ -14,9 +14,9 @@ missions:
       - aides-territoires
       - place-de-marche-inclusion
   - start: 2024-08-05
-    end: 2026-12-31
+    end: 2027-05-31
     status: service
-    employer: Scopyleft
+    employer: CDLC
     startups:
       - ma-cantine-egalim
 badges:

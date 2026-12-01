@@ -11,7 +11,7 @@ competences:
   - Python
 missions:
   - start: 2024-12-16
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Mon Equipe Produit
     startups:

@@ -7,10 +7,9 @@ competences: []
 missions:
   - start: 2026-01-19
     end: 2027-02-26
-    employer: IGN
     status: admin
+    employer: IGN
     startups:
       - mission.debroussaillement
-teams: []
 ---
 Géomaticienne et cheffe de projet

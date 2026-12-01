@@ -9,9 +9,9 @@ competences:
   - Facilitation
 missions:
   - start: 2025-12-04
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
-    employer: Malt
+    employer: Telescoop
     startups:
       - suite-numerique
 ---

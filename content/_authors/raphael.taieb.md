@@ -11,7 +11,7 @@ missions:
     startups:
       - mobilic
   - start: 2023-09-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

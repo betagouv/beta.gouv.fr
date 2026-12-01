@@ -12,6 +12,4 @@ missions:
     end: 2026-12-01
     status: admin
     employer: DINUM
-teams:
-  - /teams/al-lia-nce-transverse
 ---
