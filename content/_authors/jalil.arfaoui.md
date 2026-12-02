@@ -6,7 +6,7 @@ link: https://jalil.arfaoui.net/
 github: JalilArfaoui
 missions:
   - start: 2024-02-22
-    end: 2027-01-01
+    end: 2027-03-02
     status: independent
     employer: INOPS
     startups:

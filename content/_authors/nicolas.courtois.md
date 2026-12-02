@@ -37,7 +37,7 @@ missions:
     startups:
       - je-deviens-etudiant
   - start: 2026-05-19
-    end: 2026-12-31
+    end: 2027-04-30
     status: independent
     employer: Docaposte
     startups:

@@ -21,12 +21,12 @@ missions:
     startups:
       - datalma
   - start: 2026-06-01
-    end: 2026-09-30
+    end: 2027-01-31
     status: independent
     startups:
       - reglementation-nitrates
   - start: 2026-08-12
-    end: 2026-12-31
+    end: 2027-01-31
     status: independent
     employer: ut7
     startups:

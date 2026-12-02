@@ -4,7 +4,7 @@ role: Chargé de déploiement
 domaine: Déploiement
 missions:
   - start: 2023-01-02
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     startups:
       - sante-psy-etudiant

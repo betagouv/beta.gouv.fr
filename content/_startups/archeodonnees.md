@@ -27,6 +27,7 @@ events:
     comment: Comité d'investissement suite à la pré-construction
 redirect_from:
   - /startups/archeo-data
+budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques?utm_id=share-doc
 link: ''
 ---
 

@@ -5,7 +5,7 @@ domaine: Développement
 github: HubM
 missions:
   - start: 2022-06-20
-    end: 2027-01-02
+    end: 2027-03-02
     status: independent
     employer: Malt
     startups:

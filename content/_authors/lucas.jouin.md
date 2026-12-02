@@ -1,6 +1,6 @@
 ---
 fullname: Lucas Jouin
-role: PO / UX Designer
+role: Product Owner et Designer
 domaine: Design
 link: https://lucasjouin.com/
 github: LuluFreeDesign
