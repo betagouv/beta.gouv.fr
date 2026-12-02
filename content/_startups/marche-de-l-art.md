@@ -13,9 +13,13 @@ sponsors:
 phases:
   - name: investigation
     start: 2026-09-17
+  - name: construction
+    start: 2027-01-04
 events:
   - name: product_launch
     date: 2026-09-17
+techno: []
+budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques?utm_id=share-doc
 link: ''
 ---
 ## Contexte

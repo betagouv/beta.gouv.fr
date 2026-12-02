@@ -24,7 +24,7 @@ missions:
     startups:
       - carbure
   - start: 2026-08-31
-    end: 2026-11-30
+    end: 2027-06-02
     status: independent
     employer: Numa
     startups:

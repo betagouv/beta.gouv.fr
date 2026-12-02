@@ -24,9 +24,13 @@ link: https://jafer.beta.gouv.fr/
 stats_url: https://jafer.beta.gouv.fr/chiffres-cles
 dashlord_url: https://dashlord.incubateur.net/url/jafer-beta-gouv-fr/best-practices/
 budget_url: https://pad.numerique.gouv.fr/s/WYougVwWu#JAFER
-techno: []
+techno:
+  - java
+  - angular
+  - spring
 contact_dinum: julie.guyot
 impact_url: https://docs.numerique.gouv.fr/docs/b76bde8e-7ad9-4ae1-a898-8b55f952c17c/
+repository: https://pic.sg.social.gouv.fr/socialgouv/produits-dnum/citoyens/cdtn/code-du-travail-numerique/-/tags/v4.257.0
 ---
 ## Contexte
 

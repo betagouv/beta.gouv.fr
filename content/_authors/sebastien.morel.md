@@ -15,7 +15,7 @@ competences:
   - SEO
 missions:
   - start: 2024-10-07
-    end: 2026-12-07
+    end: 2025-12-31
     status: admin
     employer: Éducation nationale
     startups:
@@ -29,4 +29,5 @@ missions:
       - an-su
 teams:
   - /teams/menj-animation
+github: https://gitlab.com/digital-commons/world/european-union/france/administration/education-nationale/domaine/incubateur
 ---

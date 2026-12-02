@@ -9,4 +9,6 @@ missions:
   - start: 2026-06-23
     end: 2027-09-23
     status: admin
+    startups:
+      - arret-sur-depot
 ---

@@ -1,15 +1,15 @@
 ---
 analyse_risques: false
 mon_service_securise: false
-contact: TBA@beta.gouv.fr
+contact: dahl-ia@beta.gouv.fr
 thematiques:
   - Logement
   - Justice
   - Administratif
 usertypes:
   - etat
-title: DAHL'ia
-mission: Assistant IA pour faciliter le traitement administratif des contentieux DALO et DAHO
+title: DAHLIA
+mission: Faciliter le traitement administratif des contentieux DALO et DAHO
 incubator: mtes
 sponsors:
   - /organisations/dgaln
@@ -29,8 +29,9 @@ events:
   - name: committee
     date: 2026-01-29
     comment: ' Validation du passage en construction  sur le volet «contentieux»'
-techno: []
-link: ''
+techno:
+  - django
+link: https://dahlia.beta.gouv.fr/
 ---
 ## Politique publique 
 

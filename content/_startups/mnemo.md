@@ -22,6 +22,7 @@ phases:
 events:
   - name: committee
     date: 2026-06-04
+budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques?utm_id=share-doc
 link: ''
 ---
 ## Contexte

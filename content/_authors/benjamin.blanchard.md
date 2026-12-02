@@ -6,15 +6,14 @@ competences: []
 missions:
   - start: 2026-06-23
     end: 2026-12-31
-    employer: Numa
     status: independent
+    employer: Numa
     startups:
       - budget-facile
   - start: 2026-08-31
     end: 2026-12-31
-    employer: Numa
     status: independent
+    employer: Numa
     startups:
       - budget-facile
-teams: []
 ---
