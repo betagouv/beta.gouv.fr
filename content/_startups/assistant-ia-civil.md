@@ -25,6 +25,9 @@ techno:
   - LLM
 contact_dinum: elsa.le-duigou
 contact_incubator: anaick.heurtault
+repository: https://git.anje-justice.fr/se
+budget_url: https://grist.numerique.gouv.fr/o/docs/wWwz1g4ktSYPn2bRGZZeyv
+impact_url: https://docs.numerique.gouv.fr/docs/4020c00d-08e7-4742-bb5f-0c00fab99e25/
 link: ''
 ---
 ## Contexte
@@ -73,36 +76,5 @@ Valider la mesure d'impact (temps gagné) par un test grandeur nature auprès de
 - déployer l'outil auprès de plus de 150 testeurs
 - améliorer les cas d'usage existant, la fiabilité 
 - ajouter de nouvelles fonctionnalités (Amélioration par IA, source, langage)
-
-
-### Code source
-
-Disponible sur le gitlab de l'incubateur justice sur demande (non open-source)
-
-### Budget
-
-73 k € dépensé pour la phase de construction du 07/12/2025 au 01/07/2026 
-
-247 k € obtenu au dernier comité du 02 juillet 2026 pour la phase de construction jusqu'à décembre 2026
-
-### Matrice d'impact
-- Le produit est-il utilisable ? 
-
-+90 % des utilisateurs trouvent l'interface claire et intutitive
-
-- Le produit est-il utilisé ? 
-
-4 dossiers chargées / magistrat / semaine (moyenne)
-En cours de calcul : taux de rétention
-
-- Le produit est-il utile ? 
-
-En cous de construction : Temps gagné par dossier
-
-### Statistiques d'usage
-
-227 utilisateurs invités pour l'expérimentation
-
-100 utilisateurs réguliers 
 
 

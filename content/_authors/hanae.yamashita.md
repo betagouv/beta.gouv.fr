@@ -10,7 +10,7 @@ missions:
     startups:
       - potentiel
   - start: 2025-08-18
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Octo Malt
     startups:

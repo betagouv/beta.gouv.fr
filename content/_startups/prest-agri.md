@@ -15,7 +15,7 @@ phases:
   - name: investigation
     start: 2025-07-30
   - name: construction
-    start: 2026-01-05
+    start: 2027-06-30
 events:
   - name: product_launch
     date: 2025-09-28
@@ -28,6 +28,7 @@ thematiques:
 impact_url: https://docs.numerique.gouv.fr/docs/4ec78655-07ea-4fad-85a1-2d298bbf9594/
 contact_dinum: magali.marcel
 contact_incubator: jennifer.stephan
+budget_url: https://grist.numerique.gouv.fr/o/prestagri/uzXCACUqYUHx/PrestAgri
 link: ''
 ---
 Simplifier les démarches des agents du Ministère de l’agriculture permettra de faciliter l’instruction des dossiers. Cette simplification est également un outil d’aide à la décision et au pilotage des politiques publiques en matière d’action sociale.

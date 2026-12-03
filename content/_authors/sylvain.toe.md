@@ -17,8 +17,8 @@ missions:
     status: independent
     employer: Malt
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
 previously:
   - e-controle
   - aides-territoires

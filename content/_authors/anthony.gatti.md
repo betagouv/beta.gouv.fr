@@ -32,8 +32,8 @@ missions:
     status: independent
     employer: Malt
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
 badges:
   - segur
 competences:
