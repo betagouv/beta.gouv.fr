@@ -4,7 +4,7 @@ role: 'Chargée d''études '
 domaine: Déploiement
 missions:
   - start: 2024-09-04
-    end: 2026-12-18
+    end: 2027-05-18
     status: independent
     startups:
       - envergo

@@ -20,19 +20,19 @@ missions:
     status: independent
     employer: IPPON
     startups:
-      - envirogend
+      - stopdepotsauvage
   - start: 2024-11-15
     end: 2025-02-11
     status: independent
     employer: NUMA
     startups:
-      - envirogend
+      - stopdepotsauvage
   - start: 2025-01-01
     end: 2025-12-01
     status: independent
     employer: dynergie
     startups:
-      - envirogend
+      - stopdepotsauvage
   - start: 2025-05-02
     end: 2026-10-30
     status: independent
@@ -44,8 +44,8 @@ missions:
     status: independent
     employer: Malt
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
   - start: 2026-05-01
     end: 2026-12-30
     status: independent
@@ -57,7 +57,7 @@ missions:
     status: independent
     employer: 'La Manufacture - Cober - Docaposte '
     startups:
-      - envirogend
+      - stopdepotsauvage
 competences:
   - Coaching
   - Product strategy

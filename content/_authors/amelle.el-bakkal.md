@@ -15,7 +15,7 @@ missions:
     status: service
     employer: Octo
     startups:
-      - envirogend
+      - stopdepotsauvage
   - start: 2025-09-01
     end: 2025-12-31
     status: independent

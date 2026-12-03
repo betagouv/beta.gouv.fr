@@ -1,17 +1,17 @@
 ---
 fullname: Rémi Mélisson
-role: Data scientist / Backend dev
+role: AI Engineer
 domaine: Data
 avatar: https://incubateur.social.gouv.fr/static/images/members/remi.m.jpg
 missions:
   - start: 2019-10-01
-    end: 2027-01-01
+    end: 2027-06-03
     status: independent
-    employer: octo
+    employer: Opteamis
     startups:
       - codedutravail
   - start: 2024-09-20
-    end: 2026-12-31
+    end: 2027-05-28
     status: independent
     employer: opteamis
     startups:

@@ -13,16 +13,13 @@ mission: Rendre la lutte contre les dépôts sauvages plus efficace en reliant d
 incubator: mtes
 contact_dinum: samuel.goldszmidt
 contact_incubator: samuel.goldszmidt
-sponsors: []
 phases:
   - name: investigation
-    comment: null
     start: 2026-08-20
-    end: null
 events:
   - name: other
-    comment: ''
     date: 2026-12-02
+link: ''
 ---
 
 ## Contexte

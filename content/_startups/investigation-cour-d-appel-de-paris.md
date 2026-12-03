@@ -35,6 +35,8 @@ techno:
 contact_dinum: elsa.le-duigou
 contact_incubator: anaick.heurtault
 link: https://map.app.cc-snc.anje-justice.fr/
+budget_url: https://grist.numerique.gouv.fr/o/docs/5mxmFRopyXQm/Budget-MAP-Mon-assistant-penal
+impact_url: https://docs.numerique.gouv.fr/docs/db0aca7d-7bf2-48fc-a573-1d163b68b563/
 ---
 
 
@@ -75,37 +77,7 @@ Le produit Mon assistant parquet en cours de construction vise à offrir les fon
 
 * Permettre aux utilisateurs d’interroger eux-mêmes la procédure.
 
-### Code source
 
-Disponible sur le gitlab de l'incubateur justice sur demande (non open-source)
-
-### Budget
-
-153 k € pour la phase de construction du 29/05/2025 au 17/11/2026
-
-175 k € pour la phase de construction du 17/11/2026 au 19/05/2026
-
-183 k € obtenu au dernier comité du 19 mai 2026 à courir jusqu'au comité de décembre 2026
-
-### Matrice d'impact
-- Le produit est-il utilisable ? 
-
-+90 % des utilisateurs trouvent l'interface claire et intuitive
-
-- Le produit est-il utilisé ? 
-
-4,3 procédures chargées / magistrat / semaine (moyenne)
-30% taux de rétention
-
-- Le produit est-il utile ? 
-
-En cous de construction : Temps gagné par procédures
-
-### Statistiques d'usage
-
-168 utilisateurs invités pour l'expérimentation
-
-58 utilisateurs réguliers 
 
 
 
