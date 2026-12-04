@@ -7,6 +7,7 @@ title: Mon espace collectivité
 contact: monespacecollectivite@anct.gouv.fr
 redirect_from:
   - /startups/mon.espae.collectivite
+  - /startups/mon.espae.collectivite.html
 sponsors:
   - /organisations/anct
   - /organisations/dinum
