@@ -13,7 +13,7 @@ competences:
   - UX
 missions:
   - start: 2024-09-02
-    end: 2026-12-31
+    end: 2027-03-30
     status: independent
     employer: Malt
     startups:

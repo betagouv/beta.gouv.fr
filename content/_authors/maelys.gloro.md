@@ -14,7 +14,7 @@ missions:
     startups:
       - data.etat
   - start: 2024-09-01
-    end: 2026-03-31
+    end: 2027-12-31
     status: admin
     employer: SGAR Bretagne et DITP
   - start: 2026-05-04

@@ -2,7 +2,7 @@
 fullname: Laurent Barbat
 domaine: Coaching
 link: https://www.linkedin.com/in/laurentbarbat/
-role: Designer Produit / Coach
+role: Designer / Coach
 github: laurentux
 missions:
   - start: 2021-09-21
@@ -18,7 +18,7 @@ missions:
     startups:
       - aldo
   - start: 2023-06-12
-    end: 2026-12-04
+    end: 2027-06-04
     status: independent
     employer: Dynergie
     startups:

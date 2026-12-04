@@ -4,7 +4,7 @@ role: Product manager
 domaine: Produit
 missions:
   - start: 2021-09-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: /ut7
     startups:

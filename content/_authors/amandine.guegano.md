@@ -9,7 +9,7 @@ competences:
   - UX Research
 missions:
   - start: 2024-05-06
-    end: 2026-11-30
+    end: 2027-04-30
     status: independent
     employer: Malt
     startups:
@@ -33,7 +33,7 @@ missions:
     startups:
       - ca-se
   - start: 2025-07-01
-    end: 2026-11-30
+    end: 2027-04-30
     status: independent
     employer: Numa
     startups:

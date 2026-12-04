@@ -28,27 +28,21 @@ sponsors:
   - /organisations/interieur
 phases:
   - name: investigation
-    comment: null
     start: 2024-04-26
-    end: null
   - name: construction
-    comment: null
     start: 2025-01-01
-    end: null
   - name: acceleration
-    comment: null
     start: 2025-10-01
-    end: null
 events:
   - name: committee
-    comment: Validation et financement des phases suivantes du produit
     date: 2025-07-04
+    comment: Validation et financement des phases suivantes du produit
   - name: committee
-    comment: Validation financement FINDPE
     date: 2025-12-09
+    comment: Validation financement FINDPE
   - name: committee
-    comment: Comité d'investissement
     date: 2026-03-23
+    comment: Comité d'investissement
 ---
 ## Contexte
 
