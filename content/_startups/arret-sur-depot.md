@@ -19,6 +19,8 @@ phases:
 events:
   - name: other
     date: 2026-12-02
+sponsors:
+  - /organisations/mtes
 link: ''
 ---
 

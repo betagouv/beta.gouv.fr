@@ -5,7 +5,7 @@ domaine: Développement
 github: Guitguitou
 missions:
   - start: 2022-03-07
-    end: 2026-12-09
+    end: 2027-03-10
     status: service
     employer: Captive
     startups:

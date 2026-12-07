@@ -18,7 +18,7 @@ missions:
     startups:
       - mistral-penal
   - start: 2025-01-06
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Malt
     startups:

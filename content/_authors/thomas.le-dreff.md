@@ -7,7 +7,7 @@ competences:
   - UX
 missions:
   - start: 2026-08-31
-    end: 2027-05-17
+    end: 2026-12-06
     status: independent
     employer: Octo
     startups:
