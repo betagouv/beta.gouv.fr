@@ -4,9 +4,9 @@ role: Product Owner / Business Developer
 domaine: Déploiement
 missions:
   - start: 2023-10-04
-    end: 2026-12-09
+    end: 2027-06-07
     status: independent
-    employer: Little Big Connection
+    employer: THEODO/MALT
     startups:
       - jafer
 memberType: beta

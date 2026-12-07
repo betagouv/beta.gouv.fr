@@ -10,11 +10,10 @@ competences:
 missions:
   - start: 2026-12-09
     end: 2027-05-09
-    employer: Cober / La Manufacture
     status: independent
+    employer: Cober / La Manufacture
     startups:
       - partageons-l-eau
-teams: []
 ---
 Je suis Lead Designer, spécialisée en design de produits et de services, avec une solide expertise en recherche utilisateur. Depuis 2014, j’accompagne de grands groupes (Nike, Air Liquide, Tag Heuer, Deezer…) ainsi que des startups (Lyv, Owkin, Graph My Tech) pour relever leurs défis UX.
 

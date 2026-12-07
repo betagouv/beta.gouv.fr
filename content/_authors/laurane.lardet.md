@@ -6,9 +6,8 @@ competences: []
 missions:
   - start: 2026-12-04
     end: 2027-12-04
-    employer: France Travail
     status: admin
+    employer: France Travail
     startups:
       - estime.formation
-teams: []
 ---
