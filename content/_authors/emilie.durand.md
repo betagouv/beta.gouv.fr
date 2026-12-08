@@ -1,5 +1,5 @@
 ---
-fullname: Emilie Durand
+fullname: Elie Durand
 role: Designer
 domaine: Design
 competences: []

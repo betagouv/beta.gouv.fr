@@ -8,10 +8,9 @@ competences:
 missions:
   - start: 2026-12-01
     end: 2027-01-31
-    employer: DJEPVA
     status: independent
+    employer: DJEPVA
     startups:
       - api-engagement
       - plateforme-de-l-engagement
-teams: []
 ---

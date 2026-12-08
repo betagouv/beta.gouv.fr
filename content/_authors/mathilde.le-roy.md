@@ -5,9 +5,12 @@ domaine: Intraprenariat
 link: https://www.linkedin.com/in/mleroy/
 competences:
   - Intrapreneur(se)
+  - Product strategy
+  - Croissance
+  - Administration Publique
 missions:
   - start: 2025-01-07
-    end: 2027-01-06
+    end: 2028-01-06
     status: admin
     startups:
       - france.nation.verte.agir

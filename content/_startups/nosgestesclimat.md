@@ -35,6 +35,8 @@ events:
     date: 2025-12-09
   - name: committee
     date: 2026-05-06
+  - name: committee
+    date: 2026-12-02
 phases:
   - name: consolidation
     comment: Spin-off de Datagir
@@ -56,31 +58,39 @@ fast:
 thematiques:
   - Écologie
 mon_service_securise: true
-impact_url: https://fichiers.numerique.gouv.fr/explorer/items/files/11dd2271-0202-439c-a14e-9bddbfa858cf
+impact_url: https://nosgestesclimat.fr/matrice-impact
 contact_dinum: mathilde.le-roy
+contact_incubator: martin.regner
 ---
 ## Contexte
 
-On ne présente plus le changement climatique. 1,5 degrés ou 2 degrés sont des objectifs aujourd'hui bien connus. Seulement, à partir des faits et mécanismes physiques et des chiffres de réchauffement planétaire, comment se traduisent les objectifs de l'accord de Paris dans notre vie quotidienne ? Autrement dit, quelle est *mon* empreinte sur le climat, de quoi est-elle constituée ? Et comment puis-je agir dessus, efficacement ?
+On ne présente plus le changement climatique. Les objectifs de 1,5 °C et 2 °C sont aujourd'hui bien connus. Mais comment se traduisent-ils dans notre vie quotidienne ? Quelle est *mon* empreinte sur le climat, de quoi est-elle constituée, et comment puis-je agir dessus, efficacement et à mon rythme ?
 
 ## Problème
 
-Une des incompréhensions les plus courantes identifiées est la méconnaissance des ordres de grandeur de l'empreinte personnelle et sa décomposition. À titre d'exemple, un coup de projecteur immense a été mis par les médias sur l'empreinte climat du numérique, à tel point que de nombreux citoyens se donnent pour objectif prioritaire de trier leur boîte mail, alors même que l'empreinte de ce "geste" est très faible relativement aux autres postes (voiture, avion, chauffage, etc.).
+La méconnaissance des ordres de grandeur reste un frein majeur. De nombreux citoyens se donnent par exemple pour priorité de trier leur boîte mail, alors que l'effet de ce geste est très faible au regard d'autres postes comme la voiture, l'avion, le chauffage ou l'alimentation.
 
-De nombreux calculateurs d'empreinte climat individuelle de consommation existent, mais aucun ne se distingue en termes de simplicité et d'attractivité de l'interface (de nombreuses autres applications de contenu pour attirer l'attention sur le sujet climatique, souvent jugées barbantes) et de fiabilité du calcul (périmètre complet, mise à jour régulière et itération collaborative), aussi bien effective que perçue (importance de la marque publique). 
+Et connaître son empreinte ne suffit pas. Pour passer à l'action, chacun a besoin de pistes adaptées à sa situation, à ses moyens et à ses contraintes, sans jugement ni culpabilisation.
 
 ## Solution
 
-Nos Gestes Climat est un site public et gratuit, qui permet au citoyen sans connaissances préalables de calculer son empreinte climat individuelle de consommation, en 10/15 minutes dans une application Web interactive disponible sur un maximum de terminaux utilisateurs. Depuis 2024, Nos Gestes Climat intègre en plus du calculateur d'empreinte carbone un calculateur d'empreinte eau, devenant ainsi le premier calculateur multi-empreinte pour les particuliers. 
+Nos Gestes Climat est le service public et gratuit de l'ADEME qui permet à chacun de **mesurer** son empreinte, de la **comprendre** et d'**agir** pour la réduire.
 
-Le modèle est open source et les choix méthodologiques transparents et documentés, afin que les personnes qui souhaitent entrer dans le détail le puissent.
+- **Un test accessible à tous** : en une dizaine de minutes et sans connaissances préalables, il estime l'empreinte carbone liée à son mode de vie, complétée d'une estimation de l'empreinte eau.
+- **Un passage à l'action personnalisé** : depuis juin 2026, un parcours propose des actions adaptées au profil de chacun, avec leur potentiel de réduction, des conseils pratiques, les bénéfices pour soi et les aides disponibles. Chacun peut composer son plan d'action et le retrouver dans son espace personnel.
+- **Une démarche transparente** : le code est ouvert, les choix méthodologiques sont documentés et le modèle de calcul est mis à jour régulièrement.
 
-Nos Gestes Climat inclut également un parcours de passage à l'action pour présenter à ceux qui le veulent les moyens d'action concrète pour réduire leur empreinte écologique, et participer à atteindre les objectifs climat.
+En 2026, J'agis, service auparavant porté par le SGPE, a rejoint l'ADEME et s'est rapproché de Nos Gestes Climat. Son expérience enrichit désormais le parcours d'action : un même site permet d'aller de la prise de conscience au passage à l'action.
 
 ## Stratégie
 
-L’objectif de Nos Gestes Climat est d’être diffusé facilement au niveau individuel, par exemple via les réseaux sociaux, avec un objectif de viralité.
+**Diffuser largement**, avec le concours de relais : entreprises, associations, établissements d'enseignement, collectivités, administrations et médias. Le test peut être intégré à un site tiers en quelques clics (iframe) ou proposé à un groupe sous forme de campagne collective.
 
-Un autre axe de diffusion sont les médias Web déjà existants (sites d'associations, médias, blogs, administrations, etc.) via une intégration en quelques clics sous forme d’iframe. Des dizaines d'intégrations ont d’ores et déjà été réalisées.
+**Mesurer ce qui compte** : au-delà du nombre de tests, notre boussole devient le **volume de tonnes de CO2 potentiellement réduites grâce aux plans d'action** des utilisateurs. L'enjeu n'est plus seulement de sensibiliser, mais d'aider à agir.
 
-Nos Gestes Climat compte aujourd’hui plus de 3 millions de tests réalisés (mai 2026) et s'est imposé comme un calculateur de référence !
+## Résultats
+
+- **Plus de 3,3 millions de tests** réalisés depuis l'origine (décembre 2026)
+- **Un indice de recommandation (NPS) de 42** en 2026, contre environ 20 en 2025
+- **Plus de 100 000 comptes** créés depuis leur lancement début 2026
+- **Une cinquantaine d'actions** proposées dès le lancement du parcours, rédigées en collaboration avec les experts de l'ADEME
