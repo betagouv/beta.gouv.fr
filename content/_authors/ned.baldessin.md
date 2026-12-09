@@ -9,6 +9,7 @@ missions:
     status: admin
     employer: Ministère de la Culture
     startups:
+      - archeolog-ia
       - donnees-spectacle
       - etat-sanitaire-des-monuments-historiques-en-mobilite
       - euphrosyne
