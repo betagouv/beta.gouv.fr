@@ -9,14 +9,14 @@ missions:
     employer: Incubateur France Travail
     startups:
       - mes-aides-france-travail
+      - travailler.en.france
   - start: 2023-10-02
-    end: 2026-12-30
+    end: 2027-03-09
     status: independent
     employer: Incubateur France Travail
     startups:
       - filiere-economique-du-sport
       - l-application-du-cej
-      - travailler.en.france
 memberType: beta
 link: https://www.linkedin.com/in/luongpm/
 competences: []
