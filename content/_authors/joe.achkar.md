@@ -13,7 +13,7 @@ missions:
       - api-engagement
       - snu
   - start: 2020-05-18
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: Malt - Theodo
     startups:
@@ -23,6 +23,8 @@ competences:
   - Coaching
   - Déploiement
   - Intrapreneur(se)
+  - Pérennisation
+  - Opération
 ---
 Curieux et ouvert d’esprit, je suis passionné par l’innovation, le numérique et la création de services centrés sur l’utilisateur.
 

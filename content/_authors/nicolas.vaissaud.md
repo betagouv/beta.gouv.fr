@@ -6,7 +6,7 @@ link: https://codeconut.fr
 github: NVaissaud
 missions:
   - start: 2017-02-14
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: MALT
     startups:

@@ -7,7 +7,7 @@ competences:
   - Croissance
 missions:
   - start: 2026-08-24
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: DJEPVA
     startups:
