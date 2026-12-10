@@ -16,7 +16,7 @@ missions:
     startups:
       - agents.en.intervention
   - start: 2026-11-02
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: Malt
     startups:

@@ -1,7 +1,7 @@
 ---
 fullname: Jonathan Louis
 domaine: Déploiement
-role: Chargé de déploiement SEO
+role: Chargé de déploiement  & impact
 github: Jonathan2051
 missions:
   - start: 2020-07-20

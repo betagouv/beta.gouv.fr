@@ -12,7 +12,7 @@ competences:
   - Data Science
 missions:
   - start: 2025-10-09
-    end: 2027-01-30
+    end: 2027-02-28
     status: independent
     employer: Malt
     startups:
