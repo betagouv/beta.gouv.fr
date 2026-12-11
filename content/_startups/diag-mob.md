@@ -16,6 +16,9 @@ events:
   - name: committee
     date: 2026-01-10
     comment: Le comité a validé une phase d'expérimentation de 6 mois de la solution
+  - name: committee
+    date: 2026-06-24
+    comment: Le comité a validé la poursuite de la phase d'expérimentation pour 6 mois supplémentaire
 thematiques:
   - Écologie
   - Transports

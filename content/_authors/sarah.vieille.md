@@ -7,7 +7,7 @@ competences:
   - Communication
 missions:
   - start: 2024-07-08
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: Malt
     startups:
