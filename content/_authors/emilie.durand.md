@@ -11,5 +11,5 @@ missions:
     startups:
       - monitorfish
       - rapportnav
-github: emiliedurand-design
+github: eliedurand-design
 ---

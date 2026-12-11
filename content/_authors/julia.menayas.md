@@ -9,7 +9,7 @@ competences:
   - Communication
 missions:
   - start: 2026-06-08
-    end: 2027-03-26
+    end: 2027-05-31
     status: independent
     employer: DJEPVA
     startups:

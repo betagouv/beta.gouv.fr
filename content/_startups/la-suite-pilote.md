@@ -3,16 +3,13 @@ contact: pilote.ditp@modernisation.gouv.fr
 title: La Suite PILOTE
 mission: Une offre interministérielle pour aider les administrations à suivre les résultats de leurs actions et à s’en servir pour décider.
 incubator: dinum
-sponsors: []
 phases:
   - name: investigation
-    comment: null
     start: 2026-12-10
-    end: null
 events:
   - name: product_launch
-    comment: ''
     date: 2026-12-10
+link: ''
 ---
 ### Contexte
 
