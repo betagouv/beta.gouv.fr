@@ -6,7 +6,7 @@ competences:
   - Intrapreneur(se)
 missions:
   - start: 2026-06-01
-    end: 2027-01-13
+    end: 2027-06-30
     status: admin
     employer: incubateur justice
     startups:

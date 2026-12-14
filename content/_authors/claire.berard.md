@@ -37,8 +37,6 @@ competences:
   - Communication
   - Facilitation
   - Product strategy
-teams:
-  - /teams/lab-mi
 github: clairebrrd
 ---
 Product Owner | Coaching produit & agile | Innovation numérique & Transformation publique | IA 

@@ -29,7 +29,7 @@ missions:
     startups:
       - docurba
   - start: 2026-10-03
-    end: 2027-03-18
+    end: 2027-06-14
     status: independent
     employer: Crème de la Crème
     startups:

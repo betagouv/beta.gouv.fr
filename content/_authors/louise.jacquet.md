@@ -4,7 +4,7 @@ role: Product designer
 domaine: Design
 missions:
   - start: 2023-11-06
-    end: 2027-01-31
+    end: 2027-03-31
     status: independent
     employer: Opteamis
     startups:
