@@ -7,7 +7,7 @@ competences:
   - Communication
 missions:
   - start: 2025-10-10
-    end: 2026-12-16
+    end: 2027-05-16
     status: independent
     employer: Scopopop
     startups:

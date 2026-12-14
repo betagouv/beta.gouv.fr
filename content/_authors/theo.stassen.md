@@ -11,7 +11,7 @@ competences:
   - Développement Full-stack
 missions:
   - start: 2026-09-14
-    end: 2026-12-15
+    end: 2027-06-15
     status: admin
     employer: Louvre
 ---

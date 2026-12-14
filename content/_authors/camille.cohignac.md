@@ -9,5 +9,12 @@ missions:
     employer: Ground
     startups:
       - dossierfacile
+  - start: 2026-12-14
+    end: 2027-06-14
+    status: independent
+    employer: Numa
+    startups:
+      - transport
+competences: []
 ---
 Coach produit, inspecteur gadget

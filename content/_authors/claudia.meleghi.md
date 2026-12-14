@@ -4,7 +4,7 @@ fullname: Claudia MELEGHI
 role: Chargée de publication
 missions:
   - start: 2024-06-04
-    end: 2026-12-01
+    end: 2027-02-28
     status: independent
     employer: Diair
     startups:

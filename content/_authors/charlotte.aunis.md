@@ -7,7 +7,7 @@ competences:
   - Product strategy
 missions:
   - start: 2025-11-17
-    end: 2026-11-30
+    end: 2027-01-05
     status: independent
     employer: Malt
     startups:

@@ -12,7 +12,7 @@ missions:
       - impact.co2
       - nosgestesclimat
   - start: 2026-09-01
-    end: 2027-01-12
+    end: 2027-04-30
     status: independent
     employer: Opteamis
     startups:

@@ -15,7 +15,7 @@ techno:
   - dsfr
   - tailwindcss
   - typescript
-title: martin.letellier@beta.gouv.fr
+title: Fonds de Prévention Argile
 mission: Créer un parcours de dépôt et d'instruction de dossier fluide et en partie automatisable
 incubator: mtes
 sponsors:

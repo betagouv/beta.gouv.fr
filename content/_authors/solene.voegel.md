@@ -6,7 +6,7 @@ competences:
   - UX
 missions:
   - start: 2026-04-28
-    end: 2026-10-30
+    end: 2027-01-31
     status: independent
     employer: La Mednum
     startups:

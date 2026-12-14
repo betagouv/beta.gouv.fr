@@ -10,7 +10,7 @@ competences:
   - Sécurité informatique
 missions:
   - start: 2026-07-16
-    end: 2027-01-13
+    end: 2027-04-30
     status: independent
     employer: Docaposte
     startups:
