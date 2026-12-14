@@ -10,7 +10,7 @@ Incubateur des services numériques (ISN) de la Direction interministérielle du
  
 Téléphone : 01 71 21 11 33
 
-## Directrice de la publication
+## Directeur de la publication
  
 Monsieur Walter ARNAUD, directeur interministériel du numérique
 
