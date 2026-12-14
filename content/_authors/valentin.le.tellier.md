@@ -10,7 +10,7 @@ missions:
     startups:
       - prelevements.deau
   - start: 2026-01-01
-    end: 2026-12-31
+    end: 2027-12-31
     status: admin
     employer: Direction de l'environnement, de l'aménagement et du logement de La Réunion
     startups:

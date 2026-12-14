@@ -15,7 +15,7 @@ competences:
   - Administration Publique
 missions:
   - start: 2026-06-01
-    end: 2026-12-30
+    end: 2027-05-30
     status: independent
     employer: COBER
     startups:

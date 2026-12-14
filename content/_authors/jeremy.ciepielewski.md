@@ -6,7 +6,7 @@ github: jeremyciep
 link: https://www.weplus.fr
 missions:
   - start: 2021-11-16
-    end: 2026-12-31
+    end: 2027-06-01
     status: service
     employer: MALT
     startups:

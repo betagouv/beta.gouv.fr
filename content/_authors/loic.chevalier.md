@@ -52,9 +52,10 @@ competences:
   - No-code / automation ecosystems
 missions:
   - start: 2026-06-01
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: COBER
     startups:
       - transports-sanitaires
+github: loic-afteragency-io
 ---

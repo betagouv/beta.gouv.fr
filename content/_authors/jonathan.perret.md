@@ -5,7 +5,7 @@ domaine: Développement
 github: jonathanperret
 missions:
   - start: 2021-12-17
-    end: 2026-12-31
+    end: 2027-06-01
     status: service
     employer: /ut7
     startups:

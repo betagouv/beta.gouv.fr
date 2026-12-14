@@ -11,7 +11,7 @@ missions:
     startups:
       - pacoupa
   - start: 2026-03-23
-    end: 2026-06-23
+    end: 2027-12-31
     status: admin
     employer: ADEME
     startups:

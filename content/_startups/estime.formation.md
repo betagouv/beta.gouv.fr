@@ -65,7 +65,7 @@ impact_url: https://candidat.francetravail.fr/simulation-ressources-formation/st
 
 **Impact**
 
-💡 230 000 simulations déjà réalisées depuis le lancement.
+💡 400 000 simulations déjà réalisées depuis le lancement.
 
 💡 +10 fois plus d’actions en moyenne dans le parcours de formation, allant de l'inscription à des formations à la réalisation d’immersions après avoir utilisé le simulateur.
 
@@ -117,26 +117,10 @@ Dans le cadre de l'expérimentation RSA, le service a tout d'abord été ouvert 
 **Notre objectif est d'augmenter le taux d'entrée en formation des personnes qui auront bénéficié de notre solution.**
 
 Depuis le 15/04/2024, Estime Formation est directement accessible aux allocataires depuis le guide des simulateurs. En complément de l'ouverture aux bénéficiaires du RSA, de l'ASS et les personnes sans ressource qui ont un projet de formation, le simulateur permet également de se projeter financièrement lorsqu'on a pas de projet de formation.
-Pour les bénéficiaires de l'ACEJ, ils peuvent accéder à la simulation leur permettant d'obtenir le moment de leur rémunération.
-Depuis Septembre 2025, les bénéficiaires de l'ARE ont la possibilité d'effectuer une simulation.
+Pour les bénéficiaires de l'ACEJ, ils peuvent accéder à la simulation leur permettant d'obtenir le montant de leur rémunération.
+Depuis Septembre 2025, les bénéficiaires de l'ARE ont la possibilité d'effectuer également une simulation.
 
 Pour les autres publics, ils ont accès à une page d'information spécifique selon leur situation.
 
-*Ouvert actuellement sur les 15 régions :*
-- Haut de France
-- Pays de la Loire
-- Région Sud PACA
-- Occitanie
-- Nouvelle Aquitaine
-- Bourgogne-Franche-Comté
-- Grand Est 
-- Centre Val de Loire
-- Corse
-- Normandie
-- ARA
-- La Réunion
-- Ile de France
-- Bretagne
-- Martinique
+*L'outil est ouvert à la Métropole et aux DROMs*
 
-Premier semestre 2026, nous envisageons d'ouvrir à l'ensemble des Départements et Régions d'Outre-Mer.

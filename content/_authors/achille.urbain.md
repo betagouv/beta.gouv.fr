@@ -23,4 +23,9 @@ missions:
     employer: Omnicité
     startups:
       - mon-suivi-social
+  - start: 2026-12-09
+    end: 2027-04-09
+    status: independent
+    startups:
+      - mon-suivi-social
 ---

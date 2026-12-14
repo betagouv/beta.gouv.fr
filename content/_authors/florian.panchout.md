@@ -11,7 +11,7 @@ missions:
     startups:
       - nosgestesclimat
   - start: 2025-09-04
-    end: 2027-01-30
+    end: 2027-05-31
     status: independent
     employer: Malt
     startups:

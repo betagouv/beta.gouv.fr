@@ -18,7 +18,7 @@ missions:
     startups:
       - collectif_objets
   - start: 2025-11-25
-    end: 2026-11-27
+    end: 2027-01-31
     status: independent
     employer: UT7
     startups:

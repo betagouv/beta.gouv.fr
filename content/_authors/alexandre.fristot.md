@@ -9,7 +9,7 @@ competences:
   - Product strategy
 missions:
   - start: 2024-11-18
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Little Big Connection
     startups:

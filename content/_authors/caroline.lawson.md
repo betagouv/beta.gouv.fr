@@ -5,7 +5,7 @@ role: Recherche UX
 github: caroline-lawson
 missions:
   - start: 2021-01-26
-    end: 2026-12-31
+    end: 2027-01-31
     status: independent
     employer: /UT7
     startups:

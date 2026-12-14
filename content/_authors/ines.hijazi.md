@@ -24,6 +24,12 @@ missions:
       - psyenfantado
       - sante-psy-etudiant
   - start: 2023-04-02
+    end: 2026-10-05
+    status: independent
+    employer: malt
+    startups:
+      - mon-recap
+  - start: 2023-04-02
     end: 2024-12-30
     status: independent
     employer: malt
@@ -37,16 +43,16 @@ missions:
       - dora
       - pilotage.de.linclusion
       - place-de-marche-inclusion
-  - start: 2023-04-02
-    end: 2026-10-05
-    status: independent
-    employer: malt
-    startups:
-      - mon-recap
   - start: 2026-07-30
     end: 2027-01-30
     status: independent
     employer: numa
+  - start: 2026-12-02
+    end: 2027-03-02
+    status: independent
+    employer: numa
+    startups:
+      - arret-sur-depot
 badges:
   - segur
 teams:

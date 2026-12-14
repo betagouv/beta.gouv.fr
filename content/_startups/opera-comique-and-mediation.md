@@ -14,6 +14,8 @@ phases:
     start: 2026-01-22
   - name: construction
     start: 2026-04-20
+  - name: abandon
+    start: 2026-12-08
 events:
   - name: committee
     date: 2026-04-20

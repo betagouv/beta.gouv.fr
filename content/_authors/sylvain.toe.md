@@ -13,12 +13,12 @@ missions:
     startups:
       - sndv_maritime
   - start: 2025-04-16
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
 previously:
   - e-controle
   - aides-territoires

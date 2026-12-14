@@ -14,7 +14,7 @@ missions:
     status: admin
     employer: Gendarmerie nationale
     startups:
-      - envirogend
+      - stopdepotsauvage
 link: https://www.linkedin.com/in/soizic-billet-b28785151/
 competences:
   - Intrapreneur(se)

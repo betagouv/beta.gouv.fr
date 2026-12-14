@@ -22,7 +22,7 @@ missions:
     startups:
       - plateforme-agriculteurs
   - start: 2026-05-13
-    end: 2026-12-31
+    end: 2027-05-30
     status: service
     employer: OCTO
     startups:

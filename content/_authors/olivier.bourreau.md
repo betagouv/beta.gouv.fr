@@ -5,7 +5,7 @@ domaine: Déploiement
 github: oblab
 missions:
   - start: 2023-04-03
-    end: 2026-12-31
+    end: 2027-04-30
     status: independent
     employer: MALT
     startups:

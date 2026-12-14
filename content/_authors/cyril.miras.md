@@ -8,6 +8,12 @@ missions:
     end: 2029-09-01
     status: admin
     employer: DGALN
+  - start: 2026-12-07
+    end: 2027-03-07
+    status: admin
+    employer: DGALN
+    startups:
+      - vert.impact
 memberType: beta
 teams:
   - /teams/mtes

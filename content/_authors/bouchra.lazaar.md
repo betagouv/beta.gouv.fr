@@ -5,7 +5,7 @@ role: Chargée de déploiement
 github: bouchralazaar
 missions:
   - start: 2021-08-27
-    end: 2026-12-03
+    end: 2027-06-01
     status: independent
     employer: La turbine
     startups:

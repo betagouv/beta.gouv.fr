@@ -29,6 +29,12 @@ missions:
     employer: Turbine.coop
     startups:
       - demarches-simplifiees.fr
+  - start: 2026-12-14
+    end: 2027-05-28
+    status: independent
+    employer: Turbine.coop
+    startups:
+      - demarches-simplifiees.fr
 competences:
   - Administration Publique
   - Croissance

@@ -23,7 +23,7 @@ missions:
     startups:
       - seves
   - start: 2026-10-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

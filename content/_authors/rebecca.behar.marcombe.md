@@ -7,7 +7,7 @@ missions:
     end: 2026-01-31
     status: admin
     startups:
-      - envirogend
+      - stopdepotsauvage
 competences:
   - Intrapreneur(se)
 ---

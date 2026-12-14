@@ -10,6 +10,10 @@ missions:
     end: 2026-12-26
     status: service
     employer: France Travail
+  - start: 2026-07-01
+    end: 2026-12-10
+    status: service
+    employer: France Travail
     startups:
       - l-application-du-cej
 ---

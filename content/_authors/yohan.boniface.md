@@ -36,7 +36,7 @@ missions:
     startups:
       - infomedicament
   - start: 2026-07-06
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Docaposte
     startups:

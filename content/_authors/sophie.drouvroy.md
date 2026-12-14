@@ -28,7 +28,7 @@ missions:
       - tchap
       - visio
   - start: 2026-09-01
-    end: 2026-12-31
+    end: 2027-06-01
     status: service
     employer: Pôle Design et Accessibilité
     startups:
@@ -36,7 +36,6 @@ missions:
       - messagerie
       - proconnect
       - suite-numerique
-      - tchap
       - visio
 github: cyberbaloo
 ---

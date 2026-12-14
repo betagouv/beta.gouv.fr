@@ -18,16 +18,17 @@ phases:
     start: 2025-01-01
   - name: construction
     start: 2026-01-06
-  - name: acceleration
+  - name: transfere
     start: 2026-03-09
 events:
   - name: product_launch
     date: 2025-07-31
+  - name: other
+    date: 2026-01-06
+    comment: Passage en production et test en préfecture du 59
 link: ''
 ---
-**Le texte ci-dessous est un placeholder brouillon généré par IA. Les intrapreneurs vont mettre à jour la fiche rapidement.**
-
-Placeholder:
+Ce produit n'a pas été et n'est pas opéré selon la méthode Beta.
 
 
 ## Contexte

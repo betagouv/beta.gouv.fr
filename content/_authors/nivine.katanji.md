@@ -15,7 +15,7 @@ missions:
     startups:
       - jeveuxaider
   - start: 2026-10-13
-    end: 2026-12-12
+    end: 2027-01-31
     status: independent
     startups:
       - filiere-economique-du-sport

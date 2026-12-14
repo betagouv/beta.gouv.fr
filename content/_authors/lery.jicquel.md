@@ -22,7 +22,7 @@ missions:
       - mon-suivi-justice
       - sndv_maritime
   - start: 2026-02-12
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Dynergie
     startups:

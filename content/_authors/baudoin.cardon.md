@@ -7,7 +7,7 @@ competences:
   - Croissance
 missions:
   - start: 2024-11-29
-    end: 2026-12-24
+    end: 2027-05-30
     status: independent
     employer: Malt
     startups:

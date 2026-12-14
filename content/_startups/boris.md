@@ -21,7 +21,7 @@ events:
 link: https://boris.beta.gouv.fr
 repository: https://github.com/MTES-MCT/boris
 stats: false
-contact: nathan.gaudelet@beta.gouv.fr
+contact: evan.bourguilleau@developpement-durable.gouv.fr
 accessibility_status: non conforme
 thematiques:
   - Social

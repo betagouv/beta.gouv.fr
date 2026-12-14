@@ -12,11 +12,17 @@ missions:
     startups:
       - sante-psy-etudiant
   - start: 2025-06-01
-    end: 2026-11-29
+    end: 2026-10-31
     status: service
     employer: Pathtech
     startups:
       - mobilic
+  - start: 2026-11-30
+    end: 2027-03-30
+    status: service
+    employer: Pathtech
+    startups:
+      - sante-psy-etudiant
 memberType: autre
 competences: []
 ---

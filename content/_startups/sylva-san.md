@@ -21,12 +21,13 @@ events:
   - name: product_launch
     date: 2025-07-18
   - name: committee
-    date: 2025-10-17
+    date: 2025-10-16
   - name: committee
-    date: 2026-09-01
+    date: 2026-10-29
 techno:
   - vue
   - django
+  - python
 link: https://sylvasan.beta.gouv.fr/
 repository: https://github.com/betagouv/sylvasan/
 budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques?utm_id=share-doc
@@ -42,11 +43,15 @@ La donnée est donc la raison d'être du DSF.
 
 ## Problème
 
-Aujourd'hui, les forestiers notent principalement les données observées sur place sur papier et les saisissent ensuite dans la base de donnée une fois rentrés au bureau.
-Ce mode de fonctionnement impacte la qualité et l'exhaustivité des données et rend complexe le renseignement d'informations clés comme la localisation précise et les photos des symptômes.
-Le temps des forestiers étant compté, ce mode de fonctionnement n'encourage pas non plus la saisie systématique.
+Avant SylvaSan, la collecte des données sanitaires au DSF était largement réalisée sur papier, puis ressaisie au bureau. Ce fonctionnement impactait la qualité et l’exhaustivité des données, notamment sur des informations clés comme la localisation précise ou les photos des symptômes.
+En situation de crise, ces limites ralentissent la centralisation et l’analyse des données et donc la capacité de réaction. Dans un contexte de changement climatique où les crises sanitaires se multiplient et où le temps des agents sur le terrain est contraint, accélérer et fiabiliser la collecte des données est devenu essentiel pour mieux anticiper et réagir à la hauteur des enjeux sanitaires actuels.
 
-## Investigation
+L'investigation a également mis en lumière le principe de Sylvasan, soit des relevés terrain paramétrables, appuyés par une cartographie, répondait aux besoins de nombreux autres services extérieurs au DSF, notamment en cas de crise, non outillés à ce jour.
 
-Dans quelle mesure un outil numérique peut-il faciliter et encourager la saisie des symptômes en foret pour une donnée exhaustive et fiable ?
+## La proposition de valeur de Sylvasan
+SylvaSan est une solution souveraine interne à la DGAl, qui permet aux agents de faire des relevés terrain instantanés précis et exhaustifs grâce à une application mobile accessible hors connexion, paramétrable à volonté et facile à utiliser. 
 
+## Stratégie de construction
+Notre objectif pour les 6 prochains mois est double : 
+- d'outiller le DSF et l'écosystème forestier en couvrant l'ensemble des enquêtes terrain et les besoins d'exploitation des données associées.
+- ouvrir l'applications à d'autres services en demande via une version générique en insistant sur la partie gestion des données.

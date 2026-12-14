@@ -11,7 +11,7 @@ missions:
     startups:
       - themis
   - start: 2024-03-25
-    end: 2026-07-01
+    end: 2027-05-01
     status: independent
     employer: ANCT
     startups:

@@ -26,8 +26,8 @@ missions:
     status: independent
     employer: Dynergie
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
   - start: 2026-09-25
     end: 2026-12-25
     status: independent

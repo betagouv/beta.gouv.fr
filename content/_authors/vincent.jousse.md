@@ -14,9 +14,9 @@ missions:
       - inclusion.connect
       - les-emplois
   - start: 2024-06-03
-    end: 2026-12-02
+    end: 2027-03-02
     status: independent
-    employer: PathTech
+    employer: Malt
     startups:
       - ecobalyse
 competences:

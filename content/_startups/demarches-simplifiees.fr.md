@@ -61,7 +61,7 @@ _Faites gagner du temps à vos usagers, faites économiser de l’argent au cont
 
 **Pourquoi utiliser demarche.numerique.gouv.fr ?**
 
-- Parce que c’est **gratuit** (pour tous les organismes assurant des missions de service public - services de l’Etat, opérateurs, collectivités).
+- Parce que c’est **gratuit** (pour tous les organismes assurant des missions de service public portés par l'Etat - services de l’Etat, opérateurs).
 
 - Parce que c’est **simple** : outil entièrement en ligne (en SaaS, Software as a Service), sans installation ni paramétrage à effectuer, qui peut être utilisé directement par les services instructeurs.
 

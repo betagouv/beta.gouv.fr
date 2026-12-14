@@ -4,7 +4,7 @@ role: Responsable de partenariats et Conseil en transformation numérique (Conse
 domaine: Autre
 missions:
   - start: 2022-08-05
-    end: 2026-12-31
+    end: 2027-06-01
     status: admin
     employer: DINUM/ASN
 link: Http://www.fr.LinkedIn/in/louis-bardon

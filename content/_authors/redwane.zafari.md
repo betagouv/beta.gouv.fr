@@ -11,9 +11,9 @@ missions:
     startups:
       - a-just
   - start: 2026-02-04
-    end: 2027-01-31
+    end: 2027-05-31
     status: independent
-    employer: Pathtech
+    employer: Crème de la crème
     startups:
       - mobilic
 memberType: beta

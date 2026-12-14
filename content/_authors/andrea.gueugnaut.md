@@ -5,7 +5,7 @@ domaine: Développement
 github: Falinor
 missions:
   - start: 2022-10-17
-    end: 2026-12-31
+    end: 2027-03-01
     status: independent
     employer: Malt
     startups:

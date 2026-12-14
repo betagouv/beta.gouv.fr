@@ -20,7 +20,7 @@ missions:
       - la.communaute.de.linclusion
       - phytophare
   - start: 2024-02-14
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: MALT
     startups:
@@ -32,19 +32,19 @@ missions:
     startups:
       - tabula
   - start: 2025-01-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Dynergie
     startups:
       - mutafriches
   - start: 2026-02-02
-    end: 2026-11-27
+    end: 2026-12-01
     status: independent
     employer: Dynergie
     startups:
       - archeodonnees
   - start: 2026-05-07
-    end: 2026-12-31
+    end: 2027-03-30
     status: independent
     startups:
       - peste-porcine-africaine

@@ -11,6 +11,8 @@ phases:
     start: 2023-10-02
   - name: construction
     start: 2024-09-15
+  - name: acceleration
+    start: 2026-01-01
 repository: https://github.com/betagouv/fondation
 thematiques:
   - Justice

@@ -17,9 +17,9 @@ missions:
     startups:
       - grist.numerique.gouv.fr
   - start: 2026-01-04
-    end: 2026-12-31
+    end: 2027-05-02
     status: independent
-    employer: Malt
+    employer: La Zone
     startups:
       - suite-numerique
 memberType: beta

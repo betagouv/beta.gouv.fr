@@ -8,8 +8,8 @@ missions:
     status: admin
     employer: Gendarmerie nationale
     startups:
-      - envirogend
       - guichet-territorial-pour-la-transition-ecologique
+      - stopdepotsauvage
   - start: 2026-06-05
     end: 2026-09-05
     status: admin
