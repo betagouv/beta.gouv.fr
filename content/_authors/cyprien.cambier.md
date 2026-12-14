@@ -9,6 +9,12 @@ missions:
     status: admin
     employer: EIG
     startups:
-      - 1-eleve-1-stage
       - plateforme-d-admission-au-doctorat
+  - start: 2025-01-15
+    end: 2025-10-31
+    status: admin
+    employer: EIG
+    startups:
+      - 1-eleve-1-stage
+github: Cyprien-beta
 ---

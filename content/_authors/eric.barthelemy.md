@@ -18,7 +18,7 @@ missions:
     startups:
       - les-emplois
   - start: 2026-07-01
-    end: 2026-12-31
+    end: 2027-12-31
     status: admin
     employer: France Travail
     startups:

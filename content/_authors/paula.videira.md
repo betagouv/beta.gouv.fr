@@ -10,7 +10,7 @@ missions:
     startups:
       - stop-punaises
   - start: 2024-05-21
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: Crème de la Crème
     startups:

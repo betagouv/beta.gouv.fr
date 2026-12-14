@@ -4,7 +4,7 @@ fullname: Philippe Thomy
 role: Data
 missions:
   - start: 2024-07-01
-    end: 2026-12-30
+    end: 2027-05-30
     status: independent
     employer: Docaposte
     startups:

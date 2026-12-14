@@ -48,101 +48,64 @@ events:
     date: 2025-12-08
   - name: national_impact
     date: 2026-04-02
+  - name: committee
+    date: 2026-05-06
+  - name: committee
+    date: 2026-12-02
 impact_url: https://impactco2.fr/stats/matriceimpact
+contact_incubator: martin.regner
 ---
-[Impact CO₂](https://impactco2.fr) est le service public numérique de référence pour diffuser, à grande échelle, les ordres de grandeur carbone auprès de millions de citoyens via les médias, les entreprises, les collectivités et les services publics.
+[Impact CO₂](https://impactco2.fr) est le service public numérique de l'ADEME qui fait comprendre à chaque citoyen les ordres de grandeur de l'impact carbone de son quotidien, grâce à des outils diffusés par les entreprises, les collectivités, les associations, les médias et les services publics.
 
 ## Problème 👀
 
-L’impact environnemental est de plus en plus présent dans le débat public, mais reste **difficile à comprendre et à hiérarchiser** pour le grand public. Sur la question de **l’empreinte carbone**, la compréhension des données scientifiques et des ordres de grandeur est un **pré-requis indispensable** pour informer et sensibiliser efficacement les citoyens, et éviter les idées pré-conçues ou les intuitions qui peuvent être erronées. 
+L'impact environnemental est de plus en plus présent dans le débat public, mais reste **difficile à comprendre et à hiérarchiser**. Sans repères sur les ordres de grandeur, les intuitions peuvent être trompeuses : beaucoup s'attachent à trier leurs e-mails, alors que garder son smartphone plus longtemps ou manger moins de viande pèse bien davantage (stocker 30 To d'e-mails pendant un an émet autant qu'un repas avec du bœuf).
 
-L’exemple du numérique est relativement parlant : multiplié par des milliards d’envois, l’impact des e-mails à l’échelle planétaire est nécessairement important. Pour autant, cette information, même chiffrée en tonnes de CO2e, détourne les citoyens des enjeux de taille : garder son smartphone le plus longtemps possible si l’on reste dans le secteur du numérique, ou manger moins de viande si l’on élargit le spectre (30 To de mails stockés 1 an émettent autant que 1 repas au bœuf).
-
-Les acteurs qui diffusent ces informations (médias, entreprises, collectivités, associations, éducation) font face à une **forte barrière à l’entrée** : complexité des données, manque de temps et d’expertise pour les retraiter, difficulté à identifier des ressources à la fois pédagogiques, adaptées à leurs formats et **scientifiquement fiables**. 
-
-Dans ce contexte, **la fiabilité, la traçabilité et l’actualisation des données** sont déterminantes. Elles relèvent pleinement de la mission de **l’ADEME**. L’absence de repères validés expose à des messages mal interprétés, mal hiérarchisés, voire à des risques de simplification excessive ou de greenwashing.
-
-Disposer de **référentiels carbone clairs, mis en perspective et portés par la caution scientifique de l’ADEME** est donc un enjeu clé pour permettre une sensibilisation efficace et cohérente des citoyens à l’échelle nationale.
+Les acteurs qui relaient ces informations se heurtent à la complexité des données et au manque de temps ou d'expertise pour les rendre accessibles. Ils ont besoin de ressources **pédagogiques, fiables, sourcées et actualisées**, portées par la caution scientifique de l'ADEME.
 
 ## Solution 💡
 
-[impactCO2.fr](http://impactco2.fr/) est la **bibliothèque de ressources numériques de référence** qui  permet aux **professionnels** de communiquer facilement et efficacement sur l’impact carbone à partir des données et expertises de l’ADEME, afin de **sensibiliser les citoyens aux enjeux climatiques**.
+[impactCO2.fr](https://impactco2.fr) propose **plus de 25 ressources numériques en libre accès** : simulateurs, comparateurs, quiz, infographies. Chacune peut être **intégrée simplement sur un site**, sans compétence technique, avec son mode d'emploi et des contenus pour comprendre les données et leurs sources.
 
-Ces ressources s’adressent à une large palette d’acteurs professionnels intéressés pour relayer les outils Impact CO2 sur leurs sites :
-* **Entreprises** (Directions RSE des grands groupes, ETI, PME, start-ups, ,…) ;
-* **Associations, ONG** (événementiel, acteurs liés au climat, ,…) ;
-* **Médias** (grand public, spécialisés,…) ;
-* **Acteurs publics** (Ministères, agences publiques, collectivités, offices du tourisme, ,…)
+Les données proviennent notamment des [jeux de données ouverts de l'ADEME](https://data.ademe.fr/), de ses [études](https://librairie.ademe.fr/), de la [base Empreinte](https://base-empreinte.ademe.fr/) et d'[Agribalyse](https://agribalyse.ademe.fr/). Le code et la méthodologie sont ouverts et accessibles sur [GitHub](https://github.com/datagir/impactco2).
 
-Impact CO2 propose plus de **25 ressources / outils numériques** différents en libre accès sur son site, qui se présentent sous différentes formes : **simulateurs, comparateurs, graphiques, infographies, etc**. 
-
-Chaque outil est pensé pour pouvoir **s’intégrer simplement dans les supports numériques des professionnels de manière autonome**, sans que cela ne requiert la moindre compétence technique. Il est systématiquement accompagné du mode d’emploi pour l’intégration, et de **contenus pédagogiques type FAQ** pour comprendre les données présentées, les sources, etc. 
-
-Les données sur lesquelles sont basées les ressources sont en *open data* : [jeux de données ouverts de l'ADEME](https://data.ademe.fr/), [études de l'ADEME](https://librairie.ademe.fr/), [base Empreinte](https://base-empreinte.ademe.fr/) et [base Agribalyse](https://agribalyse.ademe.fr/). Le code source du site et la méthodologie de calcul sont entièrement open source et accessibles sur notre [repo GitHub](https://github.com/datagir/impactco2).
 
 ## Cibles et objectifs 🎯
-La cible d’Impact CO2 est double : 
-* **Une cible BtoB = les relais** : ce sont les organisations qui relaient les outils Impact CO2 au sein de leurs ressources et supports numériques ;
-* **Une cible BtoC = les citoyens** : ce sont les utilisateurs finaux des outils Impact CO2, à qui s’adresse le contenu des différents formats développés, qu’ils consultant via les intégrations sur les sites des relais.
+
+* **Les citoyens**, utilisateurs finaux : leur faire comprendre ce qui compte vraiment, sans culpabilisation, et leur donner envie d'agir.
+* **Les relais**, au premier rang desquels les responsables RSE : leur fournir des ressources fiables, pédagogiques et faciles à intégrer à leurs supports.
+
+## Déploiement 📈
+
+Impact CO₂ s'appuie sur **plus de 250 sites relais** ([galerie des exemples](https://impactco2.fr/doc/exemples?activity=all&tool=all)) :
+
+* **Entreprises** : Le Figaro Immobilier, La Redoute, Fnac Darty, Cegid, La Poste, AppartCity…
+* **Associations et ONG** : La Fresque du Climat, Greenpeace, Oxfam, Réseau Action Climat…
+* **Médias** : franceinfo, France Télévisions, Le Monde, ID L'Info Durable, Sud Ouest, Ouest-France…
+* **Culture, sport, événementiel** : Stade de France, Rock en Seine, Salon de l'Agriculture, Centre des monuments nationaux, Cinémas CGR, Opéra de Paris…
+* **Acteurs publics** : ministères de l'Économie, des Sports et de l'Agriculture, etudiant.gouv.fr, collectivités, offices de tourisme…
 
 
-Les objectifs d’Impact CO2 auprès des **acteurs relais** sont les suivants : 
-* **Mettre à disposition des référentiels carbone fiables et pédagogiques**, pour diffuser des ordres de grandeur clairs et scientifiquement robustes à partir de l’expertise de l’ADEME ;
-* **Garantir la transparence et la traçabilité des données et des méthodes**, afin de sécuriser les usages et renforcer la crédibilité des messages diffusés ;
-* **Outiller les acteurs relais avec des ressources sectorielles, personnalisables et prêtes à l’intégration** (transport, alimentation, numérique, livraison, chauffage…), adaptées à leurs contextes éditoriaux ou métiers ;
-* **Faciliter le déploiement à grande échelle de contenus de sensibilisation**, en s’intégrant simplement aux parcours et supports existants des relais.
 
+### Le Kit RSE : sensibiliser les salariés toute l'année
 
+Le [Kit RSE de l'ADEME](https://impactco2.fr/outils/kit-rse) met à disposition des responsables RSE des **campagnes de communication gratuites et clés en main**, organisées autour des temps forts de l'année. Chaque organisation y puise des messages, des visuels et des outils prêts à diffuser auprès de ses équipes.
 
-Les objectifs d’Impact CO2 auprès de **sa cible finale, à savoir les citoyens** : 
-* **Aider à comprendre les ordres de grandeur de l’empreinte carbone des gestes du quotidien**, en mettant en perspective les impacts pour mieux hiérarchiser les enjeux ;
-* **Rendre l’information carbone accessible, fiable et compréhensible**, grâce à des outils pédagogiques, transparents et fondés sur des données publiques de référence ;
-* **Donner des repères utiles pour éclairer les choix du quotidien**, sans culpabilisation, en reliant les chiffres carbone à des situations concrètes ;
-* **S’inscrire dans un parcours citoyen plus large, en facilitant le passage de la compréhension à l’action** via les autres services publics de la transition écologique.
-
-
-## Déploiement  📈
-
-Impact CO2 s'appuie aujourd’hui sur **plus de 250 sites relais** (voir la [Galerie des exemples](https://impactco2.fr/doc/exemples?activity=all&tool=all)), incluant une grande diversité d’acteurs. La stratégie de déploiement est centrée en priorité sur les acteurs ayant une communauté importante en nombre, avec un fort niveau d’engagement et un intérêt par rapport aux thématiques des outils Impact CO2. Parmi les relais phares par catégories d’acteurs, on compte : 
-* **Entreprises** : Le Figaro Immobilier, La Redoute, FNAC - Darty, Cegid, La Poste, AppartCity…
-* **Associations / ONG** : La Fresque du Climat, Greenpeace, Oxfam, Réseau Action Climat, … 
-* **Médias** : France Info, France TV, Le Monde, ID Info Durable, Sud Ouest, Ouest France, … 
-* **Acteurs culturels / sportifs, événementiels** : Stade de France, Rock en Seine, Salon de l’Agriculture, Centre des Monuments Nationaux, Cinémas CGR, Opéra de Paris, …
-* **Acteurs publics** : Ministère de l’économie et des finances, Ministère des Sports, Ministère de l’Agriculture, etudiant.gouv.fr, nombreuses collectivités et offices du tourisme, …
-
-En termes d'utilisateurs finaux, Impact CO2 génère **plus de 4 500 000 visites et vues par an de ses outils** (chiffre 2025, +50% vs. 2024), et bénéficie d’une visibilité grandissante auprès du grand public. L'impact recherché est donc d’accroître l'utilisation et le partage du site et des contenus proposés, ceci afin d’accélérer la diffusion de l'information environnementale pour nos relais et le grand public (approche B2B2C).
+Utilisé par **plus de 14 000 organisations**, il devient la pierre angulaire de notre déploiement auprès des entreprises et une porte d'entrée commune vers les outils citoyens de l'ADEME. Une édition 2027 enrichie arrive en janvier.
 
 ## Impact 🎯
 
-Impact CO2 est un service numérique conçu selon l’approche Startup d’État et piloté par l’impact.
-
-
+En 2026, nos outils devraient atteindre **5,5 millions de visites et de vues** (plus de 20 % de croissance par rapport à 2025) et **700 000 engagements**, c'est-à-dire des interactions actives avec nos outils.
 
 ###### Indicateur Étoile du Nord ⭐
 
-
-
-* Nombre d’utilisations de nos ressources (visites, vues, téléchargements, et intégrations iframe).
-
-
+À partir de 2027, nous ne mesurons plus seulement l'audience, mais **ce que les citoyens apprennent** : notre indicateur phare devient le **taux d'apprentissage effectif**, c'est-à-dire la part des utilisateurs qui retiennent au moins un ordre de grandeur grâce à nos outils.
 
 ###### Métriques de suivi 🖋️
 
-**Visites :**
+* **Audience** : visites sur le site et vues des outils intégrés sur des sites tiers
+* **Engagement** : interactions avec les outils
+* **Satisfaction** : retours des relais et des utilisateurs, dont l'indice de recommandation (NPS)
+* **Passage à l'action** : orientation vers les actions proposées par Nos Gestes Climat
 
-* Nombre de vues des iFrames intégrés sur les sites tiers (au global et pour chaque outil, suivi mensuel, annuel et cumul depuis la création de la start up)
-* Nombre de visites sur le site impactCO2.fr 
-* Part des vues iFrames dans le nombre global de visites générées (trafic généré sur nos outils sans budget d’acquisition BtoC)
-
-**Interactions :**
-
-* Taux d’interactions avec nos outils (nature de l’indicateur variable selon les outils : Clic, saisie, réalisation du quiz, …)
-
-**Satisfaction utilisateur :**
-* BtoB : enquêtes de satisfaction auprès de nos relais (questionnaire)
-* BtoC : NPS & enquête de satisfaction utilisateurs finaux (en cours de mise en place)
-
-
-Aujourd'hui, une grande partie de ces métriques d’usage et d’impact sont suivies grâce à **Matomo**, et accessibles sur la [page Statistiques](https://impactco2.fr/stats) publique depuis le “footer” du site impactCO2.fr. 
-
-**Un comité d'investissement**, instance de pilotage principal d'un produit numérique dans le programme beta.gouv.fr, a lieu tous les 6 mois pour faire le point sur l'impact obtenu par l'équipe et arbitrer sur les objectifs et les investissements consentis pour la poursuite du service.
+Les statistiques d'usage sont publiques sur la [page Statistiques](https://impactco2.fr/stats). Un **comité d'investissement** se réunit tous les six mois pour faire le point sur l'impact et arbitrer les objectifs et les moyens.

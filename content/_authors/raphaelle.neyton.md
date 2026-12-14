@@ -57,5 +57,9 @@ badges:
   - segur
 competences:
   - Coaching
+  - Facilitation
+  - Product strategy
+  - Product design
+  - Administration Publique
 github: RaphaelleNeyton
 ---

@@ -11,7 +11,7 @@ phases:
     start: 2018-12-01
   - name: acceleration
     start: 2021-01-01
-  - name: transfere
+  - name: abandon
     start: 2024-04-30
 link: https://www.monstagedetroisieme.fr/
 repository: https://github.com/betagouv/monstage

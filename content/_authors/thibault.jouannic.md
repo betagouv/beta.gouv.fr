@@ -6,7 +6,7 @@ link: https://www.miximum.fr
 github: thibault
 missions:
   - start: 2018-08-01
-    end: 2026-12-12
+    end: 2027-03-12
     status: independent
     employer: Malt
     startups:

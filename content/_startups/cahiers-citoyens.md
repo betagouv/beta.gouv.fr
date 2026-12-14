@@ -18,13 +18,15 @@ sponsors:
 phases:
   - name: investigation
     start: 2026-10-12
+  - name: construction
+    start: 2026-12-01
 events:
   - name: product_launch
     date: 2026-10-20
+usertypes: []
+techno: []
 link: ''
 ---
-Pour t'aider dans la rédaction de ta fiche produit, nous te recommandons de suivre ce plan: 
-
 ## Contexte
 
 En 2019, pendant le Grand Débat national, des milliers de citoyens ont écrit leurs attentes et leurs revendications dans des cahiers de doléances, déposés dans les mairies de toute la France. Ces cahiers ont ensuite été archivés dans les départements, mais n’ont pas encore été rendus accessibles au public.

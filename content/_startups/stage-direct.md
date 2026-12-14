@@ -14,11 +14,13 @@ phases:
   - name: investigation
     start: 2025-12-02
   - name: construction
-    start: 2026-05-07
+    start: 2026-11-01
 events:
   - name: product_launch
     date: 2025-12-18
 techno: []
+budget_url: https://docs.numerique.gouv.fr/docs/38e9ef88-c7e4-4c59-8bed-6b96312bb6ef/
+impact_url: https://docs.numerique.gouv.fr/docs/58983617-9275-4adc-8f2e-7c3ba9da5975/
 link: ''
 ---
 ## Contexte

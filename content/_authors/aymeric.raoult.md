@@ -64,6 +64,12 @@ missions:
     employer: Dynergie
     startups:
       - gestion-de-l-orientation-et-du-placement-des-mineurs-de-l-ase
+  - start: 2026-11-15
+    end: 2027-02-28
+    status: service
+    employer: Numa
+    startups:
+      - monitor-fil-cril
 competences:
   - Coaching
   - Facilitation

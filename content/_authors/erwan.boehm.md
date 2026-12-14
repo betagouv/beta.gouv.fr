@@ -22,13 +22,13 @@ missions:
     startups:
       - document-ia
   - start: 2026-04-20
-    end: 2026-06-20
+    end: 2027-01-31
     status: independent
-    employer: Scopyleft
+    employer: Scopyleft / monequipeproduit
     startups:
       - qualicharge
   - start: 2026-09-07
-    end: 2026-12-07
+    end: 2027-05-30
     status: independent
     employer: Scopyleft
     startups:

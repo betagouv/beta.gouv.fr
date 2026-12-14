@@ -12,13 +12,13 @@ missions:
     startups:
       - tdb-apprentissage
   - start: 2025-05-06
-    end: 2027-01-31
+    end: 2027-04-30
     status: independent
     employer: CDLC
     startups:
       - ma-cantine-egalim
   - start: 2026-05-22
-    end: 2027-01-31
+    end: 2027-02-28
     status: independent
     employer: Malt
     startups:

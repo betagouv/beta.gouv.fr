@@ -21,7 +21,7 @@ missions:
       - la-bonne-alternance
       - tdb-apprentissage
   - start: 2025-05-05
-    end: 2026-12-31
+    end: 2027-04-30
     status: independent
     employer: Cour de cassation
     startups:

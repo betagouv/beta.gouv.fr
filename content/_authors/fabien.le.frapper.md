@@ -6,7 +6,7 @@ link: https://fabien.cool
 github: fabienheureux
 missions:
   - start: 2024-06-24
-    end: 2027-01-01
+    end: 2027-06-02
     status: independent
     employer: Malt
     startups:

@@ -13,7 +13,7 @@ competences:
   - UX
 missions:
   - start: 2025-08-12
-    end: 2026-12-31
+    end: 2027-05-01
     status: independent
     employer: Diair
     startups:

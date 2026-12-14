@@ -4,7 +4,7 @@ fullname: Christian  Tonye
 role: Développeur Sénior
 missions:
   - start: 2024-05-13
-    end: 2026-12-29
+    end: 2027-03-28
     status: independent
     employer: MALT
     startups:

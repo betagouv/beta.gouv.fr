@@ -5,9 +5,9 @@ domaine: Déploiement
 competences: []
 missions:
   - start: 2025-05-12
-    end: 2027-01-01
+    end: 2027-06-01
     status: independent
-    employer: Scopyleft
+    employer: Crème de la crème
     startups:
       - ma-cantine-egalim
 ---

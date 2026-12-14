@@ -12,7 +12,7 @@ competences:
   - Metabase
 missions:
   - start: 2026-06-22
-    end: 2026-12-31
+    end: 2027-02-28
     status: independent
     employer: Crème de la crème
     startups:

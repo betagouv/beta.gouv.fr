@@ -6,7 +6,7 @@ competences:
   - Intrapreneur(se)
 missions:
   - start: 2026-09-14
-    end: 2026-12-31
+    end: 2027-12-31
     status: admin
     employer: Louvre
 ---

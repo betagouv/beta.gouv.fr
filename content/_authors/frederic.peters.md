@@ -8,7 +8,7 @@ competences:
   - Développement Backend
 missions:
   - start: 2026-07-27
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: UT7
     startups:

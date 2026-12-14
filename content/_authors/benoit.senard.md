@@ -10,7 +10,7 @@ competences:
   - Facilitation
 missions:
   - start: 2025-09-15
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Ut7
     startups:

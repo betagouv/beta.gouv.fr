@@ -10,6 +10,8 @@ phases:
     start: 2025-06-18
   - name: construction
     start: 2026-05-12
+  - name: abandon
+    start: 2026-11-09
 events:
   - name: product_launch
     date: 2025-01-22
@@ -25,6 +27,9 @@ events:
   - name: committee
     date: 2026-05-11
     comment: Acceptation du passage en phase de construction/ accélération
+  - name: committee
+    date: 2026-11-09
+    comment: Fin du développement, arrêt de la start up
 thematiques:
   - Travail / Emploi
   - handicap

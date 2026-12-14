@@ -4,7 +4,7 @@ role: Product Designer
 domaine: Design
 missions:
   - start: 2022-04-11
-    end: 2026-12-30
+    end: 2027-05-30
     status: independent
     employer: Malt
     startups:

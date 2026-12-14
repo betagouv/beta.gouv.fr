@@ -5,7 +5,7 @@ domaine: Développement
 github: sblondon
 missions:
   - start: 2022-09-06
-    end: 2027-01-01
+    end: 2027-02-01
     status: service
     employer: Malt
     startups:

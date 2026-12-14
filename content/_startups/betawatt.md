@@ -1,18 +1,8 @@
 ---
-mission: Améliorer le développement des projets photovoltaïques en intervenant plus en amont
-incubator: mtes
-title: BetaWatt
-contact: contact@betawatt.beta.gouv.fr
 accessibility_status: non conforme
-phases:
-  - name: investigation
-    start: 2024-04-04
-  - name: construction
-    start: 2025-09-01
-sponsors:
-  - /organisations/dgec
-  - /organisations/direction-departementale-des-territoires-de-la-charente
-  - /organisations/direction-departementale-des-territoires-de-la-haute-garonne
+contact: contact@betawatt.beta.gouv.fr
+redirect_from:
+  - /startups/pv.facile
 thematiques:
   - Énergies Renouvelables
   - Photovoltaïque
@@ -21,7 +11,19 @@ usertypes:
   - etat
   - collectivite-territoriale
 techno: []
+title: BetaWatt
+mission: Améliorer le développement des projets photovoltaïques en intervenant plus en amont
+incubator: mtes
 contact_incubator: samuel.goldszmidt
+sponsors:
+  - /organisations/dgec
+  - /organisations/direction-departementale-des-territoires-de-la-charente
+  - /organisations/direction-departementale-des-territoires-de-la-haute-garonne
+phases:
+  - name: investigation
+    start: 2024-04-04
+  - name: construction
+    start: 2025-09-01
 link: ''
 ---
 ## Contexte

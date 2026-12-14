@@ -4,7 +4,7 @@ fullname: Pierre Avizou
 role: Développeur
 missions:
   - start: 2024-04-24
-    end: 2026-12-31
+    end: 2027-02-28
     status: independent
     employer: Opteamis
     startups:

@@ -7,7 +7,7 @@ competences:
   - Administration Publique
 missions:
   - start: 2026-10-01
-    end: 2027-01-21
+    end: 2027-07-02
     status: admin
     employer: MTE
     startups:

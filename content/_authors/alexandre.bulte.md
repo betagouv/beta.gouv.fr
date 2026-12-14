@@ -17,7 +17,7 @@ missions:
     startups:
       - data.gouv.fr
   - start: 2023-03-01
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: Multi
     startups:

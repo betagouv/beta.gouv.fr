@@ -5,7 +5,7 @@ domaine: Déploiement
 link: https://www.linkedin.com/in/coline-laurent-encore-project/
 missions:
   - start: 2024-01-08
-    end: 2026-12-31
+    end: 2027-06-02
     status: independent
     employer: Malt
     startups:

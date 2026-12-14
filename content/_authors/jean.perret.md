@@ -2,7 +2,7 @@
 domaine: Coaching
 missions:
   - start: 2023-09-08
-    end: 2026-12-04
+    end: 2027-03-10
     status: independent
     employer: Numa
     startups:

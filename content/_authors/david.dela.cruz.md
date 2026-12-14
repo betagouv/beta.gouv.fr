@@ -11,7 +11,7 @@ missions:
     startups:
       - boite.aux.lettres
   - start: 2025-06-30
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
     employer: Octo
     startups:

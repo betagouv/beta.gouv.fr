@@ -22,7 +22,7 @@ missions:
     startups:
       - oriane
   - start: 2025-06-02
-    end: 2028-05-01
+    end: 2026-07-01
     status: admin
     employer: Fabrique numérique des Armées
     startups:

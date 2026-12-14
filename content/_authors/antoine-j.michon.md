@@ -11,7 +11,7 @@ competences:
   - Python
 missions:
   - start: 2025-07-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: service
     employer: Scopopop
     startups:

@@ -7,7 +7,7 @@ teams:
   - /teams/ademe
 missions:
   - start: 2024-04-08
-    end: 2027-01-29
+    end: 2027-03-31
     status: independent
     employer: resah MALT
 link: https://www.linkedin.com/in/jessicagauzi/

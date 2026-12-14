@@ -39,17 +39,23 @@ missions:
     startups:
       - donnees-spectacle
   - start: 2026-03-01
-    end: 2026-12-31
+    end: 2027-06-07
     status: independent
     employer: Ministère de la Culture
     startups:
       - etat-sanitaire-des-monuments-historiques-en-mobilite
-  - start: 2026-10-06
+  - start: 2026-06-15
     end: 2027-01-06
     status: independent
-    employer: Ministère de la Culture
+    employer: Cerema
     startups:
       - data-foncier
+  - start: 2026-11-01
+    end: 2027-04-30
+    status: independent
+    employer: Ministère de la Justice
+    startups:
+      - stage-direct
 competences:
   - Croissance
   - Gestion de Produit

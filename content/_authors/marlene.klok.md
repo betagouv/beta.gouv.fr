@@ -5,7 +5,7 @@ domaine: Design
 github: marleneklok
 missions:
   - start: 2024-03-06
-    end: 2027-01-01
+    end: 2027-05-31
     status: service
     employer: Scopopop
     startups:
