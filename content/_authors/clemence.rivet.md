@@ -12,7 +12,7 @@ missions:
       - cartographie.nationale
       - france-numerique-ensemble
   - start: 2026-09-08
-    end: 2026-12-31
+    end: 2027-06-14
     status: independent
     employer: DINUM
     startups:

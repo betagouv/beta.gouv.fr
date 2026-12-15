@@ -16,7 +16,7 @@ missions:
     status: independent
     employer: MALT
     startups:
-      - dalo-assist-usagers-et-contentieux
+      - dahlia
 memberType: beta
 competences:
   - Développement Backend

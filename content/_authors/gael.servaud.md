@@ -8,7 +8,7 @@ competences:
   - Développement Full-stack
 missions:
   - start: 2025-05-26
-    end: 2027-03-31
+    end: 2027-06-14
     status: independent
     employer: Malt
     startups:

@@ -30,6 +30,8 @@ phases:
     start: 2024-05-01
   - name: construction
     start: 2024-09-01
+  - name: acceleration
+    start: 2026-10-01
 events:
   - name: product_launch
     date: 2024-11-01

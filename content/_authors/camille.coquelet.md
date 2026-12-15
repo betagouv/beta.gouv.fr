@@ -6,9 +6,9 @@ competences:
   - Product strategy
 missions:
   - start: 2024-11-18
-    end: 2027-01-30
+    end: 2027-05-28
     status: independent
-    employer: PathTech
+    employer: Malt
     startups:
       - ecobalyse
 github: camcoq-start

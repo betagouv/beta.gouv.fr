@@ -10,7 +10,7 @@ missions:
     status: independent
     employer: Malt
     startups:
-      - dalo-assist-usagers-et-contentieux
+      - dahlia
       - quefairedemesobjetsetdechets
 previously:
   - sppnaut

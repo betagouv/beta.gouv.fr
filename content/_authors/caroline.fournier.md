@@ -11,19 +11,19 @@ missions:
     startups:
       - chauffage-urbain
   - start: 2021-04-20
-    end: 2026-12-30
+    end: 2027-06-11
     status: independent
     employer: Numa
     startups:
       - infomedicament
   - start: 2025-07-01
-    end: 2026-12-30
+    end: 2027-06-11
     status: independent
     employer: Dynergie
     startups:
       - agreste
   - start: 2026-04-03
-    end: 2026-12-30
+    end: 2027-06-11
     status: independent
     employer: Numa
     startups:

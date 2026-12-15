@@ -5,7 +5,7 @@ domaine: Produit
 github: Audrey-Avenel
 missions:
   - start: 2022-02-03
-    end: 2027-05-31
+    end: 2027-06-14
     status: independent
     employer: Malt
     startups:

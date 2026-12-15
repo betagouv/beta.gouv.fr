@@ -20,7 +20,7 @@ competences:
   - ElasticSearch
 missions:
   - start: 2026-07-07
-    end: 2027-05-30
+    end: 2027-06-14
     status: independent
     employer: RESAH-MALT
     startups:

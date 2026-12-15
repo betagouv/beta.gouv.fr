@@ -22,7 +22,7 @@ missions:
     status: independent
     employer: Malt
   - start: 2026-07-16
-    end: 2027-01-16
+    end: 2027-06-14
     status: independent
     employer: Resah/Malt
     startups:
