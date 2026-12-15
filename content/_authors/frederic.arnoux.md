@@ -4,7 +4,7 @@ fullname: Frédéric Arnoux
 role: Lead Dev / CTO
 missions:
   - start: 2024-04-25
-    end: 2027-05-31
+    end: 2027-06-14
     status: independent
     employer: Malt
     startups:

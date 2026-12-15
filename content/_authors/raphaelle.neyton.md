@@ -45,7 +45,7 @@ missions:
     status: independent
     employer: NUMA
     startups:
-      - dalo-assist-usagers-et-contentieux
+      - dahlia
   - start: 2026-06-25
     end: 2027-01-31
     status: independent

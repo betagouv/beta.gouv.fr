@@ -11,7 +11,7 @@ competences:
   - Docker
 missions:
   - start: 2026-08-17
-    end: 2027-05-31
+    end: 2027-06-14
     status: independent
     employer: RESAH-MALT
     startups:

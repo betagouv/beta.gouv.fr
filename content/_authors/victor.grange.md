@@ -53,7 +53,7 @@ missions:
     startups:
       - resultats-elections-fpt
   - start: 2026-06-01
-    end: 2026-12-30
+    end: 2027-04-30
     status: independent
     employer: 'La Manufacture - Cober - Docaposte '
     startups:

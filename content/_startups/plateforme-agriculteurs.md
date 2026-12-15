@@ -16,6 +16,8 @@ phases:
     start: 2024-05-27
   - name: construction
     start: 2025-01-01
+  - name: consolidation
+    start: 2026-11-09
 techno:
   - python
   - django
@@ -29,15 +31,18 @@ events:
     comment: Lancement du MVP
   - name: committee
     date: 2025-07-04
-    comment: Comité de fin de la 1ère phase d'investigation
+    comment: Comité de fin de la 1ère phase de construction
   - name: committee
-    date: 2026-03-13
-    comment: Comité de fin de la 2ème phase d'investigation
+    date: 2026-03-12
+    comment: Comité de fin de la 2ème phase de construction
+  - name: committee
+    date: 2026-11-06
+    comment: Comité de fin de la 3ème phase de construction
 link: https://aides-agri.beta.gouv.fr
 budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques?utm_id=share-doc
 stats_url: https://aides-agri.beta.gouv.fr/pages/statistiques
 contact_dinum: magali.marcel
-contact_incubator: magali.marcel
+contact_incubator: jennifer.stephan
 impact_url: https://docs.numerique.gouv.fr/docs/ea5dda7e-a57a-4b28-856d-3a4589e0ff8f/
 ---
 ## Contexte

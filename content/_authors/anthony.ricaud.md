@@ -18,7 +18,7 @@ missions:
     startups:
       - docurba
   - start: 2026-09-15
-    end: 2026-12-15
+    end: 2027-01-15
     status: independent
     startups:
       - sppnaut

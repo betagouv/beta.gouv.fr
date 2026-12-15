@@ -8,7 +8,7 @@ competences:
   - Python
 missions:
   - start: 2025-04-28
-    end: 2027-06-01
+    end: 2027-06-14
     status: independent
     employer: Malt
     startups:
