@@ -36,6 +36,8 @@ events:
   - name: committee
     comment: ' Validation du passage en construction  sur le volet «contentieux»'
     date: 2026-01-29
+redirect_from:
+  - /startups/dalo-assist-usagers-et-contentieux
 ---
 ## Politique publique 
 
