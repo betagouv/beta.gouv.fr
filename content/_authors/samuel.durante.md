@@ -12,7 +12,7 @@ missions:
       - envergo
       - guichet-unique-de-la-haie-envergo-agricole
   - start: 2026-07-10
-    end: 2027-01-10
+    end: 2027-05-30
     status: independent
     employer: Malt
     startups:

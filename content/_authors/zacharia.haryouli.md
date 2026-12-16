@@ -7,7 +7,7 @@ competences:
   - Droit / Affaires juridiques
 missions:
   - start: 2025-04-07
-    end: 2026-12-24
+    end: 2027-03-31
     status: independent
     employer: Opteamis
     startups:

@@ -12,7 +12,7 @@ missions:
     startups:
       - tdb-apprentissage
   - start: 2025-03-10
-    end: 2026-12-31
+    end: 2027-04-30
     status: independent
     employer: crème de la crème
     startups:

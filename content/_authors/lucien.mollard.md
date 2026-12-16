@@ -12,7 +12,7 @@ missions:
     startups:
       - dossiersco
   - start: 2019-11-12
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
     employer: Malt
     startups:
