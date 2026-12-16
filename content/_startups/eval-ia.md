@@ -11,6 +11,8 @@ incubator: mtes
 phases:
   - name: investigation
     start: 2025-06-17
+  - name: construction
+    start: 2026-12-01
 events:
   - name: product_launch
     date: 2025-10-06

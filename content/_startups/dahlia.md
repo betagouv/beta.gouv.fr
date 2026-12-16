@@ -19,23 +19,19 @@ sponsors:
   - /organisations/direction-departementale-de-l-emploi-du-travail-et-des-solidarites-du-rhone
 phases:
   - name: investigation
-    comment: null
     start: 2025-06-17
-    end: null
   - name: construction
-    comment: null
     start: 2026-01-29
-    end: null
 events:
   - name: product_launch
-    comment: Lancement de l'investigation «réponse à l'usager» et « contentieux»
     date: 2025-06-19
+    comment: Lancement de l'investigation «réponse à l'usager» et « contentieux»
   - name: other
-    comment: Fin de l'investigation «réponse à l'usager», via le déploiement d'un formulaire Démarches Simplifiées.
     date: 2025-10-17
+    comment: Fin de l'investigation «réponse à l'usager», via le déploiement d'un formulaire Démarches Simplifiées.
   - name: committee
-    comment: ' Validation du passage en construction  sur le volet «contentieux»'
     date: 2026-01-29
+    comment: ' Validation du passage en construction  sur le volet «contentieux»'
 ---
 ## Politique publique 
 

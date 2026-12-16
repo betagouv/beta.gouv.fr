@@ -9,9 +9,8 @@ competences:
 missions:
   - start: 2026-12-15
     end: 2027-12-31
-    employer: DINUM
     status: admin
+    employer: DINUM
     startups:
       - inspecteur-augmente
-teams: []
 ---

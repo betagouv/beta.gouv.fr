@@ -5,7 +5,7 @@ role: Coach
 github: pierrerousseau2312
 missions:
   - start: 2021-02-15
-    end: 2027-01-15
+    end: 2027-04-15
     status: independent
     employer: scopyleft
     startups:
@@ -13,7 +13,7 @@ missions:
       - jafer
       - precontentieux.justice
   - start: 2025-06-18
-    end: 2026-11-19
+    end: 2027-04-19
     status: independent
     employer: scopyleft
 badges:

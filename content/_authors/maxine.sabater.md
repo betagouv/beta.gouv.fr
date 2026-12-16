@@ -5,7 +5,7 @@ role: Responsable Déploiement et Partenariats
 github: maxinesabater
 missions:
   - start: 2022-11-07
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
     employer: ADEME
 previously:

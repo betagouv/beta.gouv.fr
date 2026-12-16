@@ -6,7 +6,7 @@ link: https://boissel.dev
 github: ash-crow
 missions:
   - start: 2022-01-21
-    end: 2026-12-31
+    end: 2027-03-16
     status: independent
     employer: Scalingo
     startups:

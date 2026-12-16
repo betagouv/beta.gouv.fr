@@ -15,14 +15,13 @@ competences:
   - SEO
 missions:
   - start: 2024-10-07
-    end: 2025-12-31
+    end: 2027-12-31
     status: admin
     employer: Éducation nationale
     startups:
-      - 1-eleve-1-stage
-      - monstage
+      - an-su
   - start: 2026-03-25
-    end: 2026-12-31
+    end: 2027-01-29
     status: admin
     employer: Éducation nationale
     startups:

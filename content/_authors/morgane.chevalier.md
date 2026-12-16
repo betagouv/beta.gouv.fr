@@ -4,7 +4,7 @@ role: Coach / Designer
 domaine: Design
 missions:
   - start: 2024-01-12
-    end: 2026-12-31
+    end: 2027-05-30
     status: independent
     employer: DINUM
 memberType: beta

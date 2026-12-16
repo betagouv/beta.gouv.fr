@@ -10,7 +10,7 @@ missions:
     startups:
       - mesaidesreno
   - start: 2026-01-12
-    end: 2027-01-15
+    end: 2027-03-16
     status: independent
     employer: Malt
     startups:

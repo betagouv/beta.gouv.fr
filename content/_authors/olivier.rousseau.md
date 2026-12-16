@@ -4,14 +4,13 @@ role: Coach & Biz Dev Senior
 domaine: Coaching
 missions:
   - start: 2022-11-17
-    end: 2026-12-31
+    end: 2027-05-28
     status: independent
     employer: Dinum
     startups:
       - acceslibre
-      - mon-devis-sans-oublis
   - start: 2026-09-22
-    end: 2026-12-22
+    end: 2027-05-28
     status: independent
     employer: Dinum
     startups:

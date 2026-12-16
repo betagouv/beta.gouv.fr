@@ -23,7 +23,7 @@ competences:
   - UI
 missions:
   - start: 2025-01-15
-    end: 2027-01-15
+    end: 2028-01-15
     status: admin
     employer: EIG
     startups:
