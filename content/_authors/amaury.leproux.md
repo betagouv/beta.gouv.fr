@@ -8,7 +8,7 @@ competences:
   - Développement Full-stack
 missions:
   - start: 2026-09-15
-    end: 2026-12-15
+    end: 2027-03-17
     status: independent
     employer: DOCAPOSTE / Cober
     startups:

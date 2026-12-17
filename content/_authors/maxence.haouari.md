@@ -1,6 +1,6 @@
 ---
 fullname: Maxence Haouari
-role: Data Engineer chez AssistantIA
+role: IA Engineer chez AssistantIA
 domaine: Développement
 github: maxenceh
 competences:
@@ -14,7 +14,7 @@ competences:
   - Python
 missions:
   - start: 2025-09-26
-    end: 2027-01-01
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

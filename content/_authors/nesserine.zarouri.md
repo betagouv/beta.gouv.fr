@@ -5,7 +5,7 @@ domaine: Produit
 github: NesserineZarouri
 missions:
   - start: 2022-04-12
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: SCOPYLEFT
     startups:

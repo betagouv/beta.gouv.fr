@@ -12,7 +12,7 @@ missions:
       - cnr
       - tous.a.bord
   - start: 2023-05-01
-    end: 2026-12-31
+    end: 2029-12-31
     status: admin
     employer: DINUM
     startups:

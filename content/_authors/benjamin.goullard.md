@@ -4,7 +4,7 @@ role: Déploiement
 domaine: Déploiement
 missions:
   - start: 2024-06-11
-    end: 2026-12-31
+    end: 2026-12-21
     status: independent
     employer: Malt
     startups:

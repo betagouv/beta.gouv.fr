@@ -16,7 +16,7 @@ missions:
     startups:
       - mesaidesreno
   - start: 2025-11-06
-    end: 2026-12-31
+    end: 2027-05-31
     status: independent
     employer: LBC puis La créme de la crème
     startups:

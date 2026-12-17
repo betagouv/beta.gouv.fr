@@ -26,7 +26,7 @@ missions:
     status: independent
     employer: LaZone/Pathtech (MASA)
   - start: 2026-07-01
-    end: 2027-01-31
+    end: 2027-06-17
     status: independent
     employer: RESAH/Malt (ADEME)
 incubator: ademe
