@@ -12,4 +12,5 @@ missions:
       - urbanvitaliz
 memberType: beta
 competences: []
+github: raphaelledinum-ui
 ---

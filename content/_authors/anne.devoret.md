@@ -32,7 +32,7 @@ missions:
     startups:
       - tabula
   - start: 2025-01-01
-    end: 2027-03-31
+    end: 2026-11-30
     status: independent
     employer: Dynergie
     startups:

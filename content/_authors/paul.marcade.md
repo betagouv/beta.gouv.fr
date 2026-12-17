@@ -11,11 +11,15 @@ missions:
     startups:
       - a-just
   - start: 2026-06-15
-    end: 2027-04-19
+    end: 2026-12-17
     status: independent
     employer: MALT
     startups:
       - social-numerique-gouv-fr
+  - start: 2026-06-15
+    end: 2027-04-19
+    status: independent
+    employer: MALT
 previously:
   - mon-suivi-justice
   - anct-pni-38

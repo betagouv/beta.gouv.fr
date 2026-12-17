@@ -9,7 +9,7 @@ competences:
   - Facilitation
 missions:
   - start: 2025-10-06
-    end: 2027-01-05
+    end: 2027-03-17
     status: admin
     employer: DINUM
     startups:

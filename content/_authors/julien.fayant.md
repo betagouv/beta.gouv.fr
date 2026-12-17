@@ -10,4 +10,5 @@ missions:
     end: 2028-08-31
     status: admin
     employer: DINUM
+github: julienfyt
 ---
