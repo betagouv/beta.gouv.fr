@@ -19,6 +19,7 @@ stats: false
 contact: classea12@education.gouv.fr
 redirect_from:
   - /startups/classes12.md
+  - /startups/classes12.html
 usertypes:
   - etablissement-scolaire
 dashlord_url: https://dashlord.incubateur.net/url/classe-a-12-beta-gouv-fr/
