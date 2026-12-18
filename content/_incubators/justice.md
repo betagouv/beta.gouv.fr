@@ -1,6 +1,6 @@
 ---
 title: L'Incubateur de la Justice
-short_description: Lancé en octobre 2021, cet incubateur s’intéresse aux problèmes rencontrés par <span class="fr-text--bold">les agents ou les justiciables</span>.
+short_description: 'Lancé en octobre 2021, l''Incubateur de la Justice accompagne les agents du Ministère de la justice dans leur parcours d''intrapreneur pour expérimenter et construire rapidement des services numériques simples, ergonomiques et à fort impact sur les problèmes rencontrés par les agents ou les justiciables. '
 owner: /organisations/mj
 logo: justice_logo.png
 website: https://innovation.justice.gouv.fr/

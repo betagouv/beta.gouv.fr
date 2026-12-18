@@ -1,6 +1,6 @@
 ---
 fullname: Astrid Tarteret
-role: EIG CIO
+role: Entrepreneure d'intérêt général
 domaine: Intraprenariat
 missions:
   - start: 2023-03-28

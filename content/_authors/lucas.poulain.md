@@ -1,6 +1,6 @@
 ---
 fullname: Lucas Poulain
-role: Designer développeur
+role: Designer·développeur
 domaine: Design
 github: ShallowRed
 link: https://www.linkedin.com/in/lucas-poulain-81a229171/
@@ -28,4 +28,4 @@ missions:
     startups:
       - data.gouv.fr
 ---
-Designer développeur intervenant sur des projets numériques d’intérêt général, principalement pour des acteurs publics. Ma pratique est à la croisée du design et du développement web, avec une attention particulière portée à la sobriété, l’accessibilité et la convivialité des usages.
+Designer·développeur pour des projets numériques d’intérêt général, principalement dans le cadre de l'action publique.

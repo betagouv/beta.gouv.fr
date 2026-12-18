@@ -5,13 +5,13 @@ domaine: Déploiement
 link: https://www.linkedin.com/in/fabien-giraud-52728361/
 missions:
   - start: 2024-03-19
-    end: 2027-03-21
+    end: 2027-05-21
     status: independent
     employer: Omnicité
     startups:
       - homologation
   - start: 2024-03-19
-    end: 2026-10-09
+    end: 2027-04-15
     status: independent
     employer: Omnicité
     startups:

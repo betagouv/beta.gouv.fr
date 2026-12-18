@@ -5,7 +5,7 @@ sponsors:
   - /organisations/anct
   - /organisations/dinum
 incubator: dinum_produits_interministeriels
-link: https://rdv.anct.gouv.fr
+link: https://rdv.numerique.gouv.fr
 repository: https://github.com/betagouv/rdv-service-public
 contact: support@rdv-service-public.fr
 stats: true
