@@ -2,7 +2,7 @@
 analyse_risques: false
 mon_service_securise: false
 contact: baptiste.eisele@developpement-durable.gouv.fr
-title: Mon Diag'Mob
+title: Mon Trajet Travail
 mission: Réduire l'impact des déplacements domicile - travail des agents de la fonction publique
 incubator: mtes
 phases:
@@ -57,7 +57,7 @@ Baisser l’impact environnemental des déplacements domicile-travail des agents
 
 ## Notre solution
 
-À partir d'un questionnaire sur les habitudes de mobilité adressé aux agents de la fonction publique, Mon Diag'Mob permet de : : 
+À partir d'un questionnaire sur les habitudes de mobilité adressé aux agents de la fonction publique, Mon Trajet Travail (ex Mon Diag'Mob) permet de : : 
 - cartographier les trajets et leur impact carbone ;
 - identifier les meilleures alternatives (covoiturage, vélo, TC) selon les distances, temps de trajet et infrastructures disponibles ;
 - apporter à chaque agent une réponse personnalisée et clé en main ;
@@ -68,7 +68,7 @@ En résumé, notre solution vise à accélérer la décarbonation de la mobilit�
 
 ## Phase d'expérimentation — janvier à juin 2026
 
-Nous testons actuellement la nouvelle version de Mon Diag'Mob avec pour objectifs :
+Nous testons actuellement la nouvelle version de Mon Trajet Travail (ex Mon Diag'Mob)  avec pour objectifs :
 - fédérer plusieurs services autour d'un même dispositif pour atteindre l'effet de seuil du covoiturage ;
 - 60 % des agents en voiture seule se voient proposer une alternative crédible ;
 - 6 % d'agents ayant effectivement testé une mobilité alternative.

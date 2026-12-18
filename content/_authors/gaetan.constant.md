@@ -9,9 +9,8 @@ competences:
 missions:
   - start: 2026-11-02
     end: 2027-03-03
-    employer: Mon Equipe Produit
     status: independent
+    employer: Mon Equipe Produit
     startups:
       - communs-de-la-transition-ecologique-des-collectivites
-teams: []
 ---

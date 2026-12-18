@@ -19,9 +19,9 @@ missions:
     startups:
       - umap
   - start: 2025-01-06
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
-    employer: Creme de la Creme
+    employer: Malt
     startups:
       - vues-immersives-libres
   - start: 2025-11-24
@@ -31,7 +31,7 @@ missions:
     startups:
       - viz-eau
   - start: 2025-12-01
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     employer: DYNERGIE
     startups:

@@ -5,7 +5,7 @@ domaine: Développement
 github: ThomasGuerrier
 missions:
   - start: 2022-05-13
-    end: 2027-01-31
+    end: 2027-06-30
     status: admin
     employer: Ministère de la Justice
     startups:

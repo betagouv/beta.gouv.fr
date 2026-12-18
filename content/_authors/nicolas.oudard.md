@@ -6,12 +6,17 @@ link: https://techilearned.com
 github: kolok
 missions:
   - start: 2021-06-28
+    end: 2026-12-18
+    status: independent
+    employer: Malt
+    startups:
+      - quefairedemesobjetsetdechets
+  - start: 2021-06-28
     end: 2027-03-30
     status: independent
     employer: Malt
     startups:
       - dahlia
-      - quefairedemesobjetsetdechets
 previously:
   - sppnaut
 badges:

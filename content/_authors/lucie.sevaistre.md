@@ -17,13 +17,13 @@ missions:
     startups:
       - nosgestesclimat
   - start: 2026-06-08
-    end: 2026-07-31
+    end: 2026-12-31
     status: independent
     employer: Malt
     startups:
       - plusfraichemaville
   - start: 2026-06-10
-    end: 2027-01-31
+    end: 2027-03-31
     status: independent
     employer: Malt
     startups:

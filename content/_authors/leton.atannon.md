@@ -26,4 +26,6 @@ missions:
     startups:
       - a-just
 github: latannon
+teams:
+  - /teams/justice
 ---

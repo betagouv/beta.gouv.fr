@@ -9,6 +9,8 @@ phases:
     start: 2024-04-03
   - name: construction
     start: 2025-01-01
+  - name: acceleration
+    start: 2027-01-01
 thematiques:
   - Collectivités
   - Territoires
@@ -23,8 +25,14 @@ techno:
   - python
   - strapi
 sponsors:
+  - /organisations/aix-marseille-provence-metropole
   - /organisations/anct
+  - /organisations/bordeaux-metropole
   - /organisations/cerema
+  - /organisations/dgpr
+  - /organisations/euro-metropole-de-strasbourg
+  - /organisations/nantes-metropole
+  - /organisations/ville-de-lille
 events:
   - name: committee
     date: 2024-07-03
@@ -38,12 +46,16 @@ events:
   - name: committee
     date: 2025-11-20
     comment: Comité d'investigation FINDPE. Le guichet va contribuer au financement du produit
+  - name: committee
+    date: 2026-06-17
+    comment: validation de la poursuite sous conditions de financements multiples (Cerema, guichet, Ministères, Collectivités)
 link: https://diagbruit.beta.gouv.fr/
 repository: https://github.com/betagouv/diagbruit.beta.gouv.fr
 stats_url: https://diagbruit.fr/stats
 impact_url: https://docs.numerique.gouv.fr/docs/c370925a-d67a-4177-a698-f017332dbc95/
 budget_url: https://docs.numerique.gouv.fr/docs/2ba84885-8e90-4043-b614-0d5c67a8186f/
 dashlord_url: https://dashlord.incubateur.net/url/diagbruit-beta-gouv-fr/
+contact_incubator: melanie.trope
 ---
 ## Contexte
 

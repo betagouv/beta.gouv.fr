@@ -4,7 +4,7 @@ role: Responsable de coordination administrative et financière
 domaine: Animation
 missions:
   - start: 2023-12-01
-    end: 2027-01-19
+    end: 2027-06-30
     status: admin
     employer: DINUM
 memberType: beta

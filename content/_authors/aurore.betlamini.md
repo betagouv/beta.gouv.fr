@@ -5,7 +5,7 @@ domaine: Produit
 competences: []
 missions:
   - start: 2026-01-01
-    end: 2026-12-31
+    end: 2027-12-31
     status: admin
     employer: INRAE
     startups:

@@ -1,6 +1,6 @@
 ---
 fullname: Rémi Alberola
-role: Support GUH
+role: Support
 domaine: Support
 link: http://www.linkedin.com/in/remi-alberola
 competences: []

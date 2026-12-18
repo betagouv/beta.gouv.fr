@@ -51,6 +51,9 @@ events:
   - name: committee
     date: 2026-05-22
     comment: 5ème comité d'investissement
+  - name: committee
+    date: 2026-11-27
+    comment: 6ème comité d'investissement
 ---
 ## Contexte 👀
 

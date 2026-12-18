@@ -29,7 +29,7 @@ missions:
     startups:
       - csplab
   - start: 2025-10-24
-    end: 2026-09-30
+    end: 2027-03-30
     status: independent
     employer: Docaposte
     startups:

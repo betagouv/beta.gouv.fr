@@ -6,9 +6,8 @@ competences: []
 missions:
   - start: 2026-12-10
     end: 2027-04-10
-    employer: France Travail
     status: independent
+    employer: France Travail
     startups:
       - l-application-du-cej
-teams: []
 ---
