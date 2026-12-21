@@ -1,6 +1,6 @@
 ---
 title: Mission interministérielle pour l’apprentissage
-short_description: Cet incubateur développe des services numériques pour faciliter les <span class="fr-text--bold">entrées en apprentissage</span>.
+short_description: Cet incubateur développe des services numériques pour faciliter les &lt;span class=&quot;fr-text--bold&quot;&gt;entrées en apprentissage&lt;/span&gt;.
 owner: ''
 logo: logo_beta.png
 website: https://mission-apprentissage.gitbook.io/general/

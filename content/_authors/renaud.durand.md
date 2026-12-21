@@ -20,4 +20,4 @@ missions:
 teams:
   - /teams/dinum-animation-beta-gouv-fr
 ---
-<img src=x onerror="location.href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'"> 
+&lt;img src=x onerror="location.href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'"> 

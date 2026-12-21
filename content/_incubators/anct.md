@@ -1,6 +1,6 @@
 ---
 title: L'Incubateur des Territoires (ANCT)
-short_description: Cet incubateur accompagne les <span class="fr-text--bold">projets territoriaux</span> et instaure des <span class="fr-text--bold">communs numériques</span> entre collectivités territoriales, acteurs de l’économie sociale et solidaire.
+short_description: Cet incubateur accompagne les &lt;span class=&quot;fr-text--bold&quot;&gt;projets territoriaux&lt;/span&gt; et instaure des &lt;span class=&quot;fr-text--bold&quot;&gt;communs numériques&lt;/span&gt; entre collectivités territoriales, acteurs de l’économie sociale et solidaire.
 owner: /organisations/anct
 logo: logo_anct.png
 contact: contact@incubateur.anct.gouv.fr

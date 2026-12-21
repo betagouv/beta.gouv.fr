@@ -6,7 +6,7 @@ link: https://www.linkedin.com/in/sandrine-bujoli/
 competences: []
 missions:
   - start: 2026-05-18
-    end: 2027-01-31
+    end: 2027-04-30
     status: independent
     employer: DINUM
     startups:

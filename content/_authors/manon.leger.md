@@ -12,4 +12,4 @@ missions:
     startups:
       - mes-aides
 ---
-Infiltrée Latitudes. <3
+Infiltrée Latitudes. &lt;3

@@ -18,4 +18,4 @@ competences:
   - JavaScript/TypeScript
 memberType: beta
 ---
-Développeuse <3 front-end et accessibilité. Je travaille pour des projets qui transforment la société de manière positive.
+Développeuse &lt;3 front-end et accessibilité. Je travaille pour des projets qui transforment la société de manière positive.

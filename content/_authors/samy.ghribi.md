@@ -14,7 +14,7 @@ competences:
   - PostgreSQL
 missions:
   - start: 2025-12-15
-    end: 2027-01-18
+    end: 2027-03-19
     status: independent
     employer: Little Big Connection
     startups:

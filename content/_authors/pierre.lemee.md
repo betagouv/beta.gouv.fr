@@ -6,7 +6,7 @@ link: https://www.pierrelemee.fr
 github: pierrelemee
 missions:
   - start: 2022-09-19
-    end: 2026-12-21
+    end: 2027-06-20
     status: independent
     startups:
       - precontentieux.justice

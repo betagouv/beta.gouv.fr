@@ -6,10 +6,10 @@ competences: []
 missions:
   - start: 2026-10-05
     end: 2027-02-28
-    employer: Creme de la creme
     status: independent
+    employer: Creme de la creme
     startups:
       - mes-services-cyber
 teams:
-  - /teams//teams/anssi
+  - /teams/anssi
 ---
