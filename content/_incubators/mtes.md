@@ -1,6 +1,6 @@
 ---
 title: La Fabrique Numérique de l'Ecologie (MTE)
-short_description: Lancé en 2017, cet incubateur a pour mission de soutenir les services en faveur de l’<span class="fr-text--bold">aménagement du territoire et la transition écologique</span>.
+short_description: Lancé en 2017, cet incubateur a pour mission de soutenir les services en faveur de l’&lt;span class=&quot;fr-text--bold&quot;&gt;aménagement du territoire et la transition écologique&lt;/span&gt;.
 owner: /organisations/mtes
 logo: logo_fabnum_mtes.png
 github: https://github.com/MTES-MCT/

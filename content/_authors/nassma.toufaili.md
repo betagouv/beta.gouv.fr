@@ -5,7 +5,7 @@ domaine: Attributaire
 competences: []
 missions:
   - start: 2026-06-23
-    end: 2026-12-23
+    end: 2027-05-23
     status: service
     employer: DOCAPOSTE LA MANUFACTURE
 ---

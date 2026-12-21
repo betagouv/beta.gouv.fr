@@ -1,6 +1,6 @@
 ---
 title: Plateforme de l'inclusion (GIP)
-short_description: Cet opérateur de services numériques vise à <span class="fr-text--bold">faciliter la vie des personnes en insertion</span> et de celles et ceux qui les accompagnent.
+short_description: Cet opérateur de services numériques vise à &lt;span class=&quot;fr-text--bold&quot;&gt;faciliter la vie des personnes en insertion&lt;/span&gt; et de celles et ceux qui les accompagnent.
 logo: logo_gip_inclusion.svg
 website: https://inclusion.gouv.fr/
 highlighted_startups:

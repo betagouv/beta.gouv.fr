@@ -17,4 +17,4 @@ competences:
   - PostgreSQL
   - Python
 ---
-Data scientist/engineer, option poissons ><>
+Data scientist/engineer, option poissons >&lt;>

@@ -11,7 +11,7 @@ missions:
       - osirispn
       - sepia
   - start: 2026-04-13
-    end: 2026-12-31
+    end: 2027-06-15
     status: independent
     employer: Malt
     startups:

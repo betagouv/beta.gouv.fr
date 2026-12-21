@@ -22,4 +22,4 @@ missions:
 memberType: beta
 competences: []
 ---
-Psychologie + Design = <3
+Psychologie + Design = &lt;3

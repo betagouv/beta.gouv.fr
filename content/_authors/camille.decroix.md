@@ -13,4 +13,10 @@ missions:
     employer: Malt
     startups:
       - recommandations-collaboratives
+  - start: 2026-06-01
+    end: 2027-03-21
+    status: service
+    employer: Malt
+    startups:
+      - urbanvitaliz
 ---

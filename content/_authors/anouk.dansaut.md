@@ -5,7 +5,7 @@ domaine: Autre
 github: anoukdansaut
 missions:
   - start: 2022-11-29
-    end: 2027-01-01
+    end: 2027-04-01
     status: independent
     employer: DINUM
 memberType: beta

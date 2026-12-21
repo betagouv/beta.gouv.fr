@@ -11,7 +11,7 @@ missions:
     startups:
       - trackdechets
   - start: 2026-10-05
-    end: 2027-01-05
+    end: 2027-06-05
     status: independent
     employer: Malt
     startups:

@@ -1,6 +1,6 @@
 ---
 title: Opérateur de produits interministériels
-short_description: <span class="fr-text--bold">Assurer un environnement de confiance</span> pour la mutualisation de produits numériques essentiels.
+short_description: '&lt;span class=&quot;fr-text--bold&quot;&gt;Assurer un environnement de confiance&lt;/span&gt; pour la mutualisation de produits numériques essentiels.'
 owner: /organisations/dinum
 website: https://numerique.gouv.fr/
 logo: logo_dinum.png

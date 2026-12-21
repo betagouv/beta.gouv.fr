@@ -1,13 +1,17 @@
 ---
 contact: ansu@numerique.gouv.fr
-link: https://adra.ansu-demo.net/
+link: https://ansu.incubateur.education.gouv.fr
 thematiques:
   - Inclusion numérique
   - Éducation
 usertypes:
   - Élèves
   - Professeurs
-techno: []
+techno:
+  - docker
+  - typescript
+  - react
+  - next.js
 title: AnSu
 mission: Conception de séquences pédagogiques en classe impliquant l'IA générative pour les professeurs et les élèves
 incubator: MEN
@@ -20,6 +24,10 @@ events:
   - name: product_launch
     date: 2026-03-18
     comment: Lancement de l'incubation
+repository: https://gitlab.com/digital-commons/world/european-union/france/administration/education-nationale/domaine/incubateur/projet/produit/ansu/ansu
+budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques/p/4
+contact_dinum: mathieu.rumeau
+contact_incubator: sebastien.morel
 ---
 ## Contexte
 

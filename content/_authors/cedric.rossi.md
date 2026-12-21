@@ -39,7 +39,7 @@ missions:
     startups:
       - ecobalyse
   - start: 2026-07-01
-    end: 2027-01-19
+    end: 2027-03-21
     status: independent
     employer: Malt
     startups:

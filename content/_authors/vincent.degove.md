@@ -5,9 +5,9 @@ domaine: Développement
 github: vdegove
 missions:
   - start: 2023-06-19
-    end: 2026-12-19
+    end: 2027-03-19
     status: independent
-    employer: Crème de la Crème
+    employer: 'Mon Equipe Produit (la Manufacture Cober) '
     startups:
       - transport
 memberType: beta

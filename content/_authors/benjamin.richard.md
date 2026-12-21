@@ -10,6 +10,7 @@ missions:
     startups:
       - api-engagement
       - jeveuxaider
+      - plateforme-de-l-engagement
 memberType: beta
 competences: []
 ---

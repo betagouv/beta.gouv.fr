@@ -6,9 +6,8 @@ competences: []
 missions:
   - start: 2026-11-02
     end: 2027-05-28
-    employer: Sans Objet
     status: admin
+    employer: Sans Objet
     startups:
       - romin
-teams: []
 ---

@@ -4,7 +4,7 @@ role: Opérateur Validation
 domaine: Autre
 missions:
   - start: 2023-07-20
-    end: 2027-03-31
+    end: 2027-06-20
     status: independent
     employer: dinum
     startups:

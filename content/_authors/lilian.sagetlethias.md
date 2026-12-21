@@ -43,4 +43,8 @@ competences:
   - Développement Full-stack
   - JavaScript/TypeScript
 ---
-CTO Incubateur de l'ADEME <br/>| ex-CTO Incubateur MASA <br/>| ex-Coach Tech Incubateur @SocialGouv <br/>| ex-CTO @Simbel <br/>| [Paris Deno](https://deno.paris) organizer
+CTO Incubateur de l'ADEME   
+| ex-CTO Incubateur MASA   
+| ex-Coach Tech Incubateur @SocialGouv   
+| ex-CTO @Simbel   
+| [Paris Deno](https://deno.paris) organizer

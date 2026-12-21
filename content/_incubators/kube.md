@@ -11,7 +11,7 @@ highlighted_startups:
   - civils-de-la-defense
   - usine-chatbots
 owner: /organisations/armees
-short_description: Lancé en 2019, cet incubateur encourage la transformation et l'innovation au sein du <span class="fr-text--bold">ministère des Armées</span>.
+short_description: Lancé en 2019, cet incubateur encourage la transformation et l'innovation au sein du &lt;span class=&quot;fr-text--bold&quot;&gt;ministère des Armées&lt;/span&gt;.
 ---
 L'incubateur du ministère des Armées a été créé en 2018 sous l'impulsion de la DIRISI (Direction Interarmées des Réseaux et Infrastructures des Systèmes d'Information) et de la DGNum (Direction Générale au Numérique) et est dédié aux porteurs de projet, militaires et civils de la défense.
 
