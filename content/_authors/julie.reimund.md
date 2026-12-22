@@ -8,9 +8,13 @@ competences:
   - Déploiement
 missions:
   - start: 2026-08-03
-    end: 2026-12-31
+    end: 2026-12-22
     status: independent
     employer: OCTO
     startups:
       - pass-sport
+  - start: 2026-08-03
+    end: 2026-12-31
+    status: independent
+    employer: OCTO
 ---

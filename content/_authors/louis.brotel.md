@@ -20,7 +20,7 @@ missions:
     startups:
       - certiphyto-lisa
   - start: 2026-09-21
-    end: 2026-12-21
+    end: 2027-03-21
     status: independent
     employer: Ruche numérique
     startups:

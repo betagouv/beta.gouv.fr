@@ -12,9 +12,13 @@ missions:
     startups:
       - strategies-nationales
   - start: 2026-11-04
-    end: 2027-02-04
+    end: 2026-12-22
     status: admin
     employer: Ministère des Sports
     startups:
       - pass-sport
+  - start: 2026-11-04
+    end: 2027-02-04
+    status: admin
+    employer: Ministère des Sports
 ---

@@ -20,6 +20,10 @@ missions:
     end: 2026-12-31
     status: independent
     employer: Octo (Crème de la Crème)
+  - start: 2026-08-17
+    end: 2026-12-22
+    status: independent
+    employer: Octo (Crème de la Crème)
     startups:
       - pass-sport
   - start: 2027-01-04

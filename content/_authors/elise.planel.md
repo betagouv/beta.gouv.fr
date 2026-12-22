@@ -5,7 +5,7 @@ domaine: Intraprenariat
 competences: []
 missions:
   - start: 2025-01-21
-    end: 2027-01-21
+    end: 2026-12-31
     status: admin
     employer: FRANCE TRAVAIL
     startups:
