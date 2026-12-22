@@ -4,7 +4,7 @@ role: Product Manager du Laboratoire d'innovation publique de l'ANSSI, incubateu
 domaine: Produit
 missions:
   - start: 2023-12-14
-    end: 2027-01-31
+    end: 2027-03-31
     status: independent
     startups:
       - homologation
@@ -21,7 +21,7 @@ missions:
     startups:
       - mon-aide-cyber
   - start: 2025-03-18
-    end: 2027-02-28
+    end: 2027-04-28
     status: independent
     employer: Omnicité
     startups:
