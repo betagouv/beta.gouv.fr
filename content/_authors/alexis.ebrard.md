@@ -19,7 +19,7 @@ missions:
     startups:
       - fondation
   - start: 2026-03-23
-    end: 2026-12-31
+    end: 2027-03-23
     status: independent
     employer: MALT
     startups:

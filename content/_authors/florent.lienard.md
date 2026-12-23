@@ -28,7 +28,7 @@ missions:
     startups:
       - sites-faciles
   - start: 2026-03-27
-    end: 2027-02-28
+    end: 2027-05-30
     status: independent
     employer: Malt
     startups:
