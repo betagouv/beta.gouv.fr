@@ -53,28 +53,37 @@ impact_url: https://docs.numerique.gouv.fr/docs/c7718d0e-4bc5-4712-8e6b-df8b7e89
 budget_url: https://grist.numerique.gouv.fr/o/isn/mAQJQawVbFUA/Depenses-numeriques/p/4#a1.s29.r73.c2
 link: ''
 ---
-
 # 🚀 Profilence : rendre les candidats visibles, créer des opportunités d'emploi
+
+**D'un irritant terrain à deux services numériques déployés à l'échelle nationale.**
 
 ## 🎯 Le constat : des candidats prêts à travailler, mais trop peu proposés aux entreprises
 
-**72 % des demandeurs d'emploi autorisent France Travail à proposer leur candidature aux entreprises. Pourtant, moins de 2 % bénéficient réellement de cette démarche.**
+Au moment de l'exploration, **72 % des demandeurs d'emploi autorisaient France Travail à proposer leur candidature aux entreprises. Pourtant, moins de 2 % bénéficiaient réellement de cette démarche.**
 
 Pourquoi ?
 
-Parce que proposer spontanément un candidat à une entreprise, même lorsqu'elle n'a pas publié d'offre d'emploi, reste une démarche complexe et insuffisamment organisée.
+Parce que proposer spontanément un candidat à une entreprise, même lorsqu'elle n'a pas publié d'offre d'emploi, restait une démarche complexe et insuffisamment organisée.
 
-Et parce que les conseillers qui accompagnent les demandeurs d'emploi et ceux qui travaillent avec les entreprises ne disposent pas toujours d'un moyen simple pour partager les candidatures.
+Et parce que les conseillers qui accompagnent les demandeurs d'emploi et ceux qui travaillent avec les entreprises ne disposaient pas toujours d'un moyen simple pour partager les candidatures.
 
-**Profilence est né d'une ambition : faciliter la rencontre entre les candidats et les entreprises, sans attendre qu'une offre d'emploi soit publiée.**
+**Profilence est né d'une ambition : faciliter la rencontre entre les demandeurs d'emploi et les entreprises, sans attendre qu'une offre d'emploi soit publiée.**
+
+Lauréat du Challenge national du Réseau pour l'emploi en décembre 2024, Profilence a intégré l'Incubateur de France Travail en janvier 2025 pour transformer ce constat en solutions concrètes.
 
 ---
 
 ## 🔎 Comprendre avant d'agir
 
-Nous sommes allés à la rencontre des professionnels de l'emploi pour comprendre leurs difficultés quotidiennes.
+Nous sommes allés à la rencontre des professionnels de l'emploi pour comprendre leurs difficultés quotidiennes, leurs pratiques et leurs besoins.
 
-Le constat : des pratiques très différentes selon les agences, des échanges de CV par mail, des tableaux Excel, parfois même des documents papier.
+Le constat :
+
+- Des pratiques de promotion de profil très différentes selon les agences.
+- Des parcours numériques complexes, nécessitant l'utilisation de plusieurs outils.
+- Des échanges de CV par mail, des tableaux Excel, parfois même des documents papier.
+- Un manque de visibilité sur les candidats prêts à travailler.
+- Une coopération entre professionnels qui repose encore trop souvent sur des initiatives individuelles.
 
 Résultat : des candidats identifiés, mais pas toujours connus des collègues en relation avec les entreprises.
 
@@ -86,7 +95,7 @@ Résultat : des candidats identifiés, mais pas toujours connus des collègues e
 
 ### 1. Simplifier la proposition de candidatures aux entreprises
 
-Une première expérimentation a été menée dans **3 agences France Travail et 1 Mission Locale**.
+Une première expérimentation a été menée dans **3 agences France Travail et 1 Mission locale**.
 
 Plutôt que de développer immédiatement un nouvel outil, nous avons testé une organisation simplifiée, reposant sur un formulaire et un tableau partagé.
 
@@ -97,99 +106,93 @@ Plutôt que de développer immédiatement un nouvel outil, nous avons testé une
 - **8** recrutements.
 - **40 %** de retours des employeurs sollicités.
 
-Cette première étape a montré qu'en simplifiant les démarches, les conseillers pouvaient plus facilement proposer des candidats aux entreprises.
+Cette première expérimentation a montré qu'en simplifiant les démarches, les conseillers pouvaient plus facilement proposer des candidats aux entreprises.
 
-### 🔄 Un premier tournant : des responsabilités clarifiées
+### 🔄 Un premier tournant : un projet, deux solutions complémentaires
 
-À l'issue de cette première expérimentation, une nouvelle organisation a été définie pour poursuivre le développement des solutions.
+À l'issue de cette première expérimentation, les enseignements de Profilence ont permis de faire émerger deux axes de travail complémentaires :
 
-**Le développement de la solution numérique « Promotion de profil » a été confié à la direction FT.Pro et à la DGA Tech de France Travail**, avec l'appui de Guillaume, intrapreneur de Profilence.
+- **Promotion de profil :** moderniser et simplifier le parcours de proposition de candidatures aux entreprises.
+- **Profils recommandés :** créer un vivier partagé de demandeurs d'emploi prêts à travailler, accessible aux professionnels de l'emploi.
 
-Dès ce transfert, **les dépenses de développement de cette solution n'ont plus été imputées au budget de la startup Profilence**.
+Le développement numérique de la Promotion de profil a été confié à la direction FT.Pro et à la DGA Tech de France Travail, avec l'appui de l'intrapreneur de Profilence.
 
-L'équipe a néanmoins poursuivi sa contribution à l'amélioration de la promotion de profil, notamment en expérimentant de nouvelles évolutions lors de la deuxième expérimentation.
+À compter de ce transfert, les dépenses de développement de cette solution n'ont plus été imputées au budget de la startup.
 
-Cette répartition des responsabilités a permis à **Profilence de concentrer principalement ses ressources humaines, techniques et financières sur un autre enjeu : rendre les candidats visibles et accessibles aux professionnels en relation avec les entreprises.**
-
-C'est ainsi que **« Profils recommandés » est devenu le produit numérique principal de la startup.**
+Cette répartition des responsabilités a permis à Profilence de concentrer ses ressources humaines, techniques et financières sur la construction de **Profils recommandés**, tout en poursuivant sa contribution à l'amélioration de la promotion de profil.
 
 ### 2. Créer un vivier partagé de candidats prêts à travailler
 
-La deuxième expérimentation, menée à Blois avec **France Travail, Cap emploi et la Mission Locale**, a permis de tester une nouvelle manière de coopérer entre professionnels de l'emploi.
+La deuxième expérimentation, menée à Blois avec **France Travail, Cap emploi et la Mission locale**, a permis de tester une nouvelle manière de coopérer entre professionnels de l'emploi.
 
-L'idée : permettre aux conseillers d'identifier et de partager les profils de personnes prêtes à travailler, afin de les proposer plus facilement aux entreprises.
+L'idée : permettre aux conseillers d'identifier et de partager les profils de demandeurs d'emploi prêts à travailler, afin de les mobiliser plus facilement en réponse aux besoins des entreprises.
 
-En parallèle, cette expérimentation a également permis de tester des évolutions de la promotion de profil, en complément des travaux portés par FT.Pro et la DGA Tech.
+En parallèle, cette expérimentation a également permis de tester de nouvelles évolutions de la promotion de profil.
 
-**Résultat : 7,6 % des candidats proposés aux entreprises ont retrouvé un emploi**, soit environ 1 candidat sur 13.
+**Résultat : 7,6 % des candidats proposés aux entreprises ont retrouvé un emploi, soit environ 1 candidat sur 13.**
 
-Cette expérimentation a confirmé l'intérêt d'un vivier partagé pour mieux faire connaître les candidatures, faciliter la coopération entre professionnels et favoriser les recrutements.
+Cette expérimentation a confirmé l'intérêt d'un vivier partagé pour :
 
-**Ces enseignements ont guidé la construction de « Profils recommandés », sur lequel Profilence a concentré l'essentiel de ses moyens de développement.**
+- Donner davantage de visibilité aux demandeurs d'emploi.
+- Faciliter la coopération entre professionnels.
+- Identifier plus rapidement des candidats susceptibles de répondre aux besoins des entreprises.
+- Multiplier les opportunités de mise en relation et de recrutement.
+
+Ces enseignements ont guidé la construction de **Profils recommandés**, devenu le produit numérique principal de la startup Profilence.
 
 ---
 
-## 🚀 2026 : deux services complémentaires, des responsabilités distinctes
+## 🚀 Deux services numériques complémentaires, désormais déployés à l'échelle nationale
 
-Les expérimentations de Profilence ont contribué à faire émerger deux solutions numériques complémentaires, répondant à une même ambition : faciliter les mises en relation entre les demandeurs d'emploi et les entreprises.
-
-**Depuis le 19 octobre 2026, ces deux services entrent progressivement dans les pratiques des conseillers, avec des périmètres de développement et de pilotage distincts.**
+Les expérimentations de Profilence ont contribué à faire émerger deux solutions numériques répondant à une même ambition : faciliter les mises en relation entre les demandeurs d'emploi et les entreprises.
 
 ### 🔹 Promotion de profil : simplifier la proposition de candidatures aux entreprises
 
-**Déploiement national à partir du 19 octobre 2026**
+**Déployée à l'échelle nationale depuis le 19 octobre 2026.**
 
-**Une solution numérique portée par FT.Pro et la DGA Tech de France Travail**, avec l'appui de l'intrapreneur de Profilence et les enseignements issus des expérimentations.
+Une solution numérique portée par FT.Pro et la DGA Tech de France Travail, avec l'appui de l'intrapreneur de Profilence et les enseignements issus des expérimentations.
 
-Jusqu'à présent, proposer spontanément un candidat à une entreprise nécessitait plusieurs démarches et l'utilisation de différents outils.
+Auparavant, proposer spontanément un candidat à une entreprise nécessitait plusieurs démarches et l'utilisation de différents outils.
 
 Désormais, les conseillers disposent d'un parcours simplifié pour :
 
-- **Trouver des entreprises susceptibles de recruter**, en fonction du métier recherché par le candidat et de sa localisation.
+- **Identifier des entreprises susceptibles de recruter**, en fonction du métier recherché par le demandeur d'emploi et de sa localisation.
 - **Proposer directement une candidature**, même lorsqu'aucune offre d'emploi n'est publiée.
-- **Transmettre un CV accompagné d'un message personnalisé** pour présenter les compétences et les atouts du candidat.
+- **Transmettre un CV accompagné d'un message personnalisé**, pour valoriser les compétences et les atouts du candidat.
 - **Suivre les réponses des entreprises** et les suites données aux candidatures.
 
-Ce nouveau service est destiné aux conseillers de France Travail et de Cap emploi.
+Ce service est destiné aux conseillers de France Travail et de Cap emploi.
 
-**L'objectif : multiplier les occasions de faire connaître les candidats aux entreprises et faciliter les mises en relation.**
+**L'objectif : multiplier les occasions de faire connaître les demandeurs d'emploi aux entreprises et faciliter les mises en relation, notamment sur le marché caché de l'emploi.**
 
-Si Profilence a contribué à identifier les besoins, tester de nouvelles pratiques et accompagner les évolutions, **le développement numérique de ce service relève de FT.Pro et de la DGA Tech depuis la fin de la première expérimentation, en dehors du budget de développement de la startup.**
+### 🔹 Profils recommandés : un vivier partagé pour mieux connecter les demandeurs d'emploi et les entreprises
 
-### 🔹 Profils recommandés : rendre les candidats visibles auprès des entreprises
+**Le produit numérique conçu et développé par la startup Profilence.**
 
-**Le produit numérique développé par la startup Profilence.**
-
-**66 premières agences France Travail concernées dès le 19 octobre 2026, avant une ouverture progressive à davantage d'agences.**
+**Déployé dans 66 agences pilotes le 19 octobre 2026, puis généralisé à l'échelle nationale en novembre 2026.**
 
 Imaginez un conseiller qui accompagne une personne prête à reprendre un emploi.
 
-Il connaît ses compétences, son expérience et les métiers qu'elle recherche. Mais comment faire connaître cette candidature aux collègues qui échangent quotidiennement avec les entreprises ?
+Il connaît ses compétences, son expérience, sa disponibilité et les métiers qu'elle recherche.
+
+Mais comment faire connaître cette candidature aux collègues qui échangent quotidiennement avec les entreprises, y compris au-delà de sa propre agence ?
 
 C'est précisément le rôle de **Profils recommandés**.
 
-Ce nouveau service permet aux conseillers de :
+Ce service numérique permet aux conseillers de :
 
-- **Repérer les personnes prêtes à travailler** et souhaitant être proposées aux entreprises.
-- **Partager leur candidature dans un espace commun**, accessible aux professionnels concernés.
-- **Rechercher facilement des candidats** en fonction des métiers recherchés par les entreprises.
-- **Proposer ces profils aux employeurs**, y compris avant la publication d'une offre d'emploi.
+- **Identifier et recommander des demandeurs d'emploi prêts à travailler** et souhaitant être proposés aux entreprises.
+- **Partager leurs profils dans un vivier commun**, au-delà du périmètre de leur agence.
+- **Rechercher facilement des profils** par métier, domaine d'activité ou individu.
+- **Identifier des candidats susceptibles de répondre aux besoins de recrutement des entreprises.**
+- **Proposer ces candidatures aux employeurs**, notamment grâce au service Promotion de profil.
+- **Suivre et piloter le vivier de leur agence**, grâce à un tableau de bord dédié.
 
-Les profils sont disponibles pendant une durée maximale de 90 jours et leur disponibilité est actualisée selon l'évolution de la situation des personnes.
-
-**L'objectif : donner davantage de visibilité aux demandeurs d'emploi et permettre aux entreprises de découvrir des candidatures qu'elles n'auraient peut-être jamais reçues autrement.**
+Les profils sont disponibles pendant une durée maximale de 90 jours et leur disponibilité est actualisée selon l'évolution de la situation des demandeurs d'emploi.
 
 Conçu à partir des besoins du terrain, expérimenté à Blois puis développé par l'équipe Profilence, **Profils recommandés constitue le principal investissement de la startup et le cœur de son activité depuis la réorientation de ses ressources.**
 
-### 📈 Un déploiement progressif pour accompagner les usages
-
-Le 19 octobre 2026 marque une étape majeure :
-
-- **Promotion de profil :** un nouveau parcours numérique déployé à l'échelle nationale, sous le pilotage de FT.Pro et de la DGA Tech.
-- **Profils recommandés :** un premier déploiement dans 66 agences France Travail, porté par la startup Profilence.
-- **Une ouverture élargie de Profils recommandés prévue dès novembre 2026**, avant une généralisation progressive.
-
-Les retours des conseillers permettront d'améliorer les services et de mesurer leur utilisation ainsi que leurs effets sur les recrutements.
+**L'objectif : décloisonner l'accompagnement des demandeurs d'emploi et la relation entreprise pour multiplier les opportunités de recrutement.**
 
 ---
 
@@ -197,35 +200,117 @@ Les retours des conseillers permettront d'améliorer les services et de mesurer 
 
 Prenons un exemple concret.
 
-**Sophie recherche un emploi dans la logistique.** Son conseiller sait qu'elle est disponible et possède les compétences recherchées par les entreprises du territoire.
+**Sophie recherche un emploi dans la logistique.**
 
-Grâce à **Profils recommandés**, il peut rendre sa candidature visible auprès de ses collègues.
+Son conseiller connaît ses compétences, son expérience et sait qu'elle est disponible pour reprendre un emploi.
 
-Un autre conseiller, en contact avec une entreprise qui pourrait avoir besoin de recruter, retrouve son profil.
+Grâce à **Profils recommandés**, il recommande son profil et rend sa candidature visible auprès des autres conseillers, y compris en dehors de son agence.
 
-Grâce au service **Promotion de profil**, il peut ensuite proposer directement la candidature de Sophie à cet employeur, même sans offre d'emploi publiée.
+Un conseiller en relation avec une entreprise identifie un besoin de recrutement dans la logistique.
 
-**Deux services distincts, mais complémentaires : l'un permet de rendre les candidats visibles, l'autre facilite leur mise en relation avec les entreprises.**
+En consultant le vivier, il retrouve le profil de Sophie et vérifie que ses compétences, sa disponibilité et son projet professionnel correspondent aux besoins de l'employeur.
+
+Grâce au service **Promotion de profil**, il peut ensuite proposer directement sa candidature à cette entreprise, même sans offre d'emploi publiée.
+
+Deux services distincts, mais complémentaires :
+
+- **Profils recommandés** permet de rendre les demandeurs d'emploi visibles auprès des professionnels.
+- **Promotion de profil** facilite leur mise en relation avec les entreprises.
 
 Sans attendre la publication d'une offre d'emploi, une nouvelle opportunité de rencontre devient possible.
 
-C'est toute l'ambition initiée par Profilence : mieux connecter l'accompagnement des demandeurs d'emploi aux besoins des entreprises.
+**C'est toute l'ambition initiée par Profilence : mieux connecter l'accompagnement des demandeurs d'emploi aux besoins des entreprises.**
 
 ---
 
-## 🎯 Et maintenant ?
+## 📊 Notre impact en chiffres
 
-Après avoir contribué à faire évoluer les pratiques de promotion de profil au sein de France Travail, **Profilence concentre désormais son action sur le déploiement, l'amélioration et la pérennisation de « Profils recommandés ».**
+### Les résultats des expérimentations
 
-Les prochaines étapes consisteront à :
+| Indicateur | Résultat |
+|---|---:|
+| Augmentation des promotions de profil lors de la première expérimentation | +136 % |
+| Candidatures transmises lors de la première expérimentation | 113 |
+| Recrutements lors de la première expérimentation | 8 |
+| Taux de retour des employeurs sollicités | 40 % |
+| Taux de recrutement lors de la deuxième expérimentation | 7,6 % |
 
-- **Étendre progressivement l'accès à Profils recommandés** à l'ensemble des agences France Travail.
-- **Préparer son ouverture aux autres acteurs du Réseau pour l'emploi**, notamment Cap emploi et les Missions locales.
-- **Poursuivre l'amélioration du produit**, en tenant compte des retours des utilisateurs et des besoins du terrain.
-- **Renforcer son intégration dans les outils et les pratiques des conseillers**, pour faciliter son adoption au quotidien.
-- **Mesurer son usage et sa contribution aux recrutements**, afin d'en démontrer la valeur.
-- **Préparer la pérennisation du service** et son passage vers une organisation capable d'assurer sa continuité.
+### Profils recommandés depuis son déploiement national
 
-**Notre ambition reste inchangée : permettre à davantage de demandeurs d'emploi d'être connus des entreprises et de saisir des opportunités qui, autrement, pourraient leur échapper.**
+*Données arrêtées au 30 novembre 2026 (soit 7 jours après le déploiement national).*
 
-**Profilence sortira de l'Incubateur au plus tard début février 2027**, après avoir contribué à transformer la promotion de profil et développé une solution numérique dédiée à la coopération entre professionnels de l'emploi : **Profils recommandés**.
+| Indicateur | Résultat |
+|---|---:|
+| Demandeurs d'emploi recommandés | 1 972 |
+| Conseillers utilisateurs | 873 |
+| Agences utilisatrices | 671 |
+| Promotions de profil réalisées depuis le vivier | 1 340 |
+| Recrutements confirmés | 28 |
+
+
+
+Au-delà des indicateurs d'utilisation, l'enjeu est de mesurer la contribution du service à la mise en relation entre les demandeurs d'emploi et les entreprises, à la coopération entre professionnels et aux recrutements.
+
+---
+
+## 📅 Les grandes étapes de Profilence
+
+| Période | Étape |
+|---|---|
+| Décembre 2024 | Lauréat du Challenge national du Réseau pour l'emploi |
+| Janvier 2025 | Entrée à l'Incubateur de France Travail |
+| 2025 | Exploration, recherche utilisateur et première expérimentation |
+| 2025-2026 | Deuxième expérimentation et construction de Profils recommandés |
+| 19 octobre 2026 | Déploiement national de la Promotion de profil |
+| 19 octobre 2026 | Déploiement de Profils recommandés dans 66 agences pilotes |
+| 9 novembre 2026 | Sortie officielle de l'Incubateur de France Travail |
+| 23 novembre 2026 | Généralisation de Profils recommandés |
+| 2027 | Pérennisation, développement des usages et préparation de l'ouverture au Réseau pour l'emploi |
+
+---
+
+## 🎯 2027 : de l'incubation à la pérennisation
+
+Après près de deux années d'incubation, Profilence a achevé sa mission en contribuant à la modernisation de la promotion de profil et en donnant naissance à Profils recommandés, un service numérique désormais déployé à l'échelle nationale.
+
+L'aventure se poursuit désormais en dehors de l'Incubateur de France Travail, avec une nouvelle phase consacrée à la pérennisation, à l'adoption et au développement du produit.
+
+### Les perspectives pour 2027
+
+**🏗️ Pérenniser le produit**
+
+Assurer la continuité technique et fonctionnelle de Profils recommandés au sein de l'organisation de France Travail, avec une équipe produit pérenne.
+
+**📈 Développer les usages**
+
+Accompagner les agences et les régions dans l'appropriation du service, valoriser les bonnes pratiques et favoriser la coopération entre les conseillers qui accompagnent les demandeurs d'emploi et ceux en relation avec les entreprises.
+
+**🔗 Renforcer l'intégration dans les outils métiers**
+
+Poursuivre l'intégration de Profils recommandés dans l'environnement numérique des conseillers, notamment à travers les travaux autour d'OSCAR, afin de faciliter la mobilisation des profils en réponse aux besoins des entreprises.
+
+**🤝 Préparer l'ouverture au Réseau pour l'emploi**
+
+Préparer l'ouverture progressive de Profils recommandés aux partenaires du Réseau pour l'emploi, notamment dans le cadre du programme Convergence, avec de premiers tests envisagés auprès des Missions locales en juillet 2027.
+
+**💡 Améliorer continuellement le service**
+
+Poursuivre les travaux de recherche utilisateur, recueillir les retours du terrain et faire évoluer le produit en fonction des besoins des professionnels et des données d'usage.
+
+**📊 Mesurer la valeur apportée**
+
+Suivre les usages, les mises en relation et les recrutements afin de mesurer la contribution du produit au retour à l'emploi et à la satisfaction des entreprises.
+
+---
+
+## 🏁 D'un irritant terrain à deux services numériques nationaux
+
+Tout a commencé en 2024 par un constat partagé entre conseillers : des demandeurs d'emploi prêts à travailler, mais des pratiques et des outils qui ne permettaient pas toujours de valoriser efficacement leur candidature auprès des entreprises.
+
+Près de deux années plus tard, des rencontres avec les utilisateurs, des expérimentations terrain et un travail de construction collective ont permis de faire émerger deux services numériques complémentaires, aujourd'hui déployés à l'échelle nationale.
+
+Profilence illustre la capacité des professionnels de terrain à identifier des problématiques concrètes, à expérimenter de nouvelles pratiques et à contribuer à la transformation numérique du service public de l'emploi.
+
+**Profilence est officiellement sortie de l'Incubateur de France Travail le 9 novembre 2026.**
+
+Merci à l'ensemble des conseillers, des agences, des partenaires du Réseau pour l'emploi, des équipes métiers et techniques ainsi qu'à l'Incubateur de France Travail qui ont contribué à cette aventure.

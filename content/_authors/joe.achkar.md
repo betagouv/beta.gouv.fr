@@ -13,7 +13,7 @@ missions:
       - api-engagement
       - snu
   - start: 2020-05-18
-    end: 2027-02-28
+    end: 2027-03-28
     status: independent
     employer: Malt - Theodo
     startups:
