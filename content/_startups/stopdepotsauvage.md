@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /startups/envirogend
 accessibility_status: non conforme
 contact: arthur.ribeiro-de-carvalho@gendarmerie.interieur.gouv.fr
 thematiques:
@@ -12,6 +14,7 @@ usertypes:
 techno:
   - django
   - vuejs
+budget_url: https://pad.numerique.gouv.fr/s/gm96E3s_h
 link: https://www.stopdepotsauvage.beta.gouv.fr/
 repository: https://github.com/betagouv/depots-sauvages
 stats_url: https://stopdepotsauvage-stats.osc-secnum-fr1.scalingo.io/public/dashboard/8cd29112-9497-4f0b-b8b7-1b481e2c46e5
