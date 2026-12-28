@@ -5,7 +5,7 @@ domaine: Développement
 github: cadichris
 missions:
   - start: 2022-10-03
-    end: 2027-01-25
+    end: 2027-06-25
     status: independent
     employer: Crème de la crème
     startups:

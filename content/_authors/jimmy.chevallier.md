@@ -2,10 +2,10 @@
 fullname: Jimmy Ch
 role: Autre
 domaine: Autre
-github: MrJimmyChevallier
+github: JC
 missions:
   - start: 2022-04-18
-    end: 2026-06-30
+    end: 2027-06-28
     status: independent
     employer: Malt
   - start: 2026-09-25
