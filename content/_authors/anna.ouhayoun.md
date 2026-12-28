@@ -5,11 +5,9 @@ domaine: Intraprenariat
 github: AnnaO75
 missions:
   - start: 2022-10-24
-    end: 2027-03-31
+    end: 2027-05-30
     status: admin
     employer: Direction Générale des Entreprises
-    startups:
-      - signaux-faibles
 badges:
   - segur
 link: https://fr.linkedin.com/in/anna-ouhayoun
