@@ -5,7 +5,7 @@ domaine: Déploiement
 github: victorstefanini
 missions:
   - start: 2021-09-02
-    end: 2026-12-31
+    end: 2027-06-01
     status: independent
     employer: Scopopop
     startups:

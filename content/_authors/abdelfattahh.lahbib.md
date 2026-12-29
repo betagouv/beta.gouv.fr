@@ -15,7 +15,7 @@ competences:
   - ElasticSearch
 missions:
   - start: 2024-10-01
-    end: 2026-12-31
+    end: 2027-06-27
     status: service
     employer: France travail
     startups:
