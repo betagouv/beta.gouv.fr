@@ -3,6 +3,7 @@ title: Mes aides France Travail
 mission: Le service France Travail qui permet aux personnes en insertion de trouver en 3 clics les aides humaines, matérielles et financières pour faciliter leur parcours vers l’emploi
 redirect_from:
   - /startups/mes.aides
+  - /startups/mes.aides.html
 sponsors:
   - /organisations/francetravail
   - /organisations/mtei

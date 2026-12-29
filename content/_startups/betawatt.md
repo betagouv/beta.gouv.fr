@@ -3,6 +3,7 @@ accessibility_status: non conforme
 contact: contact@betawatt.beta.gouv.fr
 redirect_from:
   - /startups/pv.facile
+  - /startups/pv.facile.html
 thematiques:
   - Énergies Renouvelables
   - Photovoltaïque

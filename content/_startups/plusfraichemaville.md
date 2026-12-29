@@ -28,6 +28,7 @@ techno:
   - Strapi
 redirect_from:
   - /startups/rafraichir.les.villes
+  - /startups/rafraichir.les.villes.html
 thematiques:
   - Écologie
 usertypes:
