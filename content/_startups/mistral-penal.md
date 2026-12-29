@@ -36,6 +36,8 @@ events:
     date: 2026-01-01
   - name: committee
     date: 2026-06-15
+  - name: committee
+    date: 2026-12-01
 phases:
   - name: investigation
     start: 2022-06-29
@@ -45,6 +47,8 @@ phases:
     start: 2025-04-04
   - name: acceleration
     start: 2025-07-01
+  - name: consolidation
+    start: 2026-12-01
 thematiques:
   - Justice
 analyse_risques: true

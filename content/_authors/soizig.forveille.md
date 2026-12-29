@@ -5,7 +5,7 @@ domaine: Design
 link: https://falafouik.com/
 missions:
   - start: 2023-09-27
-    end: 2027-01-31
+    end: 2027-03-31
     status: independent
     employer: Opteamis
     startups:
@@ -13,4 +13,4 @@ missions:
 memberType: beta
 competences: []
 ---
-Product designer à forte appétence UI et Design system. Actuellement chez France VAE.
+Product designer à forte appétence UI et Design system. Actuellement chez France VAE, à l'écoute de nouvelles opportunités.

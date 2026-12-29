@@ -9,7 +9,7 @@ competences:
   - Product strategy
 missions:
   - start: 2024-09-17
-    end: 2027-01-25
+    end: 2027-03-31
     status: independent
     employer: Opteamis
     startups:

@@ -19,7 +19,7 @@ missions:
     startups:
       - données-et-territoires
   - start: 2026-04-07
-    end: 2026-12-31
+    end: 2027-06-29
     status: independent
     employer: Crème de la crème
     startups:

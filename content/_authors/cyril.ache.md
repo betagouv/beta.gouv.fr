@@ -11,7 +11,7 @@ missions:
     startups:
       - mon-suivi-justice
   - start: 2024-05-02
-    end: 2026-12-31
+    end: 2027-06-26
     status: independent
     employer: LBC
     startups:

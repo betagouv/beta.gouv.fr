@@ -15,10 +15,14 @@ missions:
     startups:
       - france.nation.verte.agir
   - start: 2026-03-12
-    end: 2026-12-31
+    end: 2026-12-29
     status: independent
     employer: LBC
     startups:
       - mistral-penal
+  - start: 2026-03-12
+    end: 2026-12-31
+    status: independent
+    employer: LBC
 ---
 Customer Success Manager
