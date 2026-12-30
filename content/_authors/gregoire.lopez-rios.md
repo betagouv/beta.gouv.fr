@@ -11,7 +11,7 @@ missions:
     startups:
       - mon-entreprise
   - start: 2024-07-15
-    end: 2027-04-01
+    end: 2027-06-01
     status: independent
     employer: LittleBigConnection
     startups:
