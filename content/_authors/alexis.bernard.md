@@ -11,7 +11,5 @@ missions:
     end: 2026-12-30
     status: admin
     employer: DINUM
-teams:
-  - /teams/al-lia-nce-transverse
 link: https://www.linkedin.com/in/alebernard/
 ---

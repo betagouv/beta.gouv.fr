@@ -6,9 +6,8 @@ competences: []
 missions:
   - start: 2026-11-01
     end: 2027-03-29
-    employer: Docapost
     status: independent
+    employer: Docapost
     startups:
       - transports-sanitaires
-teams: []
 ---
