@@ -8,7 +8,7 @@ competences:
   - traitement de données
 missions:
   - start: 2026-06-12
-    end: 2026-12-30
+    end: 2027-04-26
     status: independent
     employer: DINUM
     startups:

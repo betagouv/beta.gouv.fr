@@ -8,8 +8,6 @@ missions:
     end: 2026-12-31
     status: admin
     employer: MTES-MCT
-teams:
-  - /teams/mtes
 competences:
   - Administration Publique
   - Coaching

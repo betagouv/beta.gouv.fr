@@ -15,14 +15,14 @@ competences:
   - UI
 missions:
   - start: 2026-07-27
-    end: 2026-12-30
+    end: 2027-01-01
     status: service
     employer: France Travail
     startups:
       - ma-communaute-crea
       - profilence
-  - start: 2026-09-25
-    end: 2026-12-25
+  - start: 2026-07-27
+    end: 2027-01-01
     status: independent
     employer: France Travail
     startups:
