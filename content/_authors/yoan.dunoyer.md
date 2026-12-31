@@ -14,8 +14,6 @@ missions:
     employer: Incubateurs
     startups:
       - mon-suivi-justice
-teams:
-  - /teams/justice
 badges:
   - segur
 competences: []
