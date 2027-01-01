@@ -31,6 +31,4 @@ missions:
       - camino
 competences:
   - Gestion de Produit
-teams:
-  - /teams/mtes
 ---

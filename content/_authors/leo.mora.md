@@ -31,6 +31,4 @@ competences:
   - Machine learning
   - Python
   - Sécurité informatique
-teams:
-  - /teams/fabnumdef
 ---

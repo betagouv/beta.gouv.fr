@@ -28,7 +28,5 @@ missions:
       - m-ir-ai
 github: Fredericdol
 competences: []
-teams:
-  - /teams/lab-mi
 link: https://www.linkedin.com/in/frederic-dol/
 ---

@@ -5,7 +5,7 @@ domaine: Support
 competences: []
 missions:
   - start: 2025-06-23
-    end: 2027-01-01
+    end: 2027-06-30
     status: independent
     employer: DINUM
     startups:

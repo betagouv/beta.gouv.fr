@@ -5,7 +5,7 @@ role: Responsable de l'ouverture des données
 github: Brewennn
 missions:
   - start: 2024-04-08
-    end: 2027-01-29
+    end: 2027-03-30
     status: independent
     employer: Pathtech
     startups:

@@ -5,7 +5,7 @@ domaine: Coaching
 github: Alexandra-LB
 missions:
   - start: 2021-04-23
-    end: 2026-12-31
+    end: 2027-06-30
     status: independent
     employer: NUMA
     startups:
