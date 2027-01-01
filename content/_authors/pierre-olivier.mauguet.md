@@ -53,7 +53,4 @@ competences:
   - Développement Backend
   - Développement Frontend
   - JavaScript/TypeScript
-teams:
-  - /teams/fabrique-dgfip-animation
-  - /teams/fabrique-dgfip-responsable-de-portefeuille
 ---

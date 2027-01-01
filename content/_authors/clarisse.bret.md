@@ -5,7 +5,7 @@ domaine: Design
 link: https://www.linkedin.com/in/clarissebret/
 missions:
   - start: 2023-11-29
-    end: 2026-12-31
+    end: 2027-03-31
     status: independent
     startups:
       - mobilic
@@ -15,7 +15,7 @@ missions:
     startups:
       - otelo
   - start: 2026-05-01
-    end: 2026-12-31
+    end: 2027-01-31
     status: independent
     startups:
       - fondation

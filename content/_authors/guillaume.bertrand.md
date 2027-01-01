@@ -22,9 +22,9 @@ missions:
     startups:
       - plusfraichemaville
   - start: 2025-09-12
-    end: 2027-01-31
+    end: 2027-06-30
     status: independent
-    employer: LBC
+    employer: Octo C2C
     startups:
       - fonds-prevention-argile
 ---

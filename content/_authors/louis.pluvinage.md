@@ -5,7 +5,7 @@ role: Développement
 github: Louifine
 missions:
   - start: 2024-04-15
-    end: 2026-12-31
+    end: 2027-06-30
     status: independent
     employer: Malt
     startups:

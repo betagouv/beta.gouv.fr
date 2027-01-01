@@ -24,7 +24,7 @@ missions:
     startups:
       - rapportnav
   - start: 2026-01-05
-    end: 2027-01-27
+    end: 2027-06-30
     status: independent
     employer: Ut/7
     startups:

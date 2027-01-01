@@ -1,5 +1,5 @@
 ---
-fullname: priscille fay
+fullname: Priscille Faÿ
 role: Product Manager
 domaine: Produit
 competences: []
